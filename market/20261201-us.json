@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261201",
+  "indicators": {
+   "S&P 500": {
+    "price": 7404.2,
+    "chg_pct": 0.81
+   },
+   "Nasdaq": {
+    "price": 24800.05,
+    "chg_pct": 1.31
+   },
+   "Dow Jones": {
+    "price": 50935.33,
+    "chg_pct": 0.22
+   },
+   "EWY": {
+    "price": 149.04,
+    "chg_pct": 2.96
+   },
+   "DRAM": {
+    "price": 42.88,
+    "chg_pct": 4.76
+   },
+   "VIX": {
+    "price": 19.26,
+    "chg_pct": -12.3
+   },
+   "US 10Y": {
+    "price": 5.05,
+    "chg_pct": 2.66
+   },
+   "Gold": {
+    "price": 3630.4,
+    "chg_pct": -0.97
+   },
+   "Silver": {
+    "price": 43.37,
+    "chg_pct": 1.04
+   },
+   "Copper": {
+    "price": 5.59,
+    "chg_pct": 2.42
+   },
+   "WTI": {
+    "price": 86.3,
+    "chg_pct": 4.73
+   },
+   "Bitcoin": {
+    "price": 60315.15,
+    "chg_pct": 1.31
+   },
+   "Ethereum": {
+    "price": 1677.24,
+    "chg_pct": 0.85
+   },
+   "USD/KRW": {
+    "price": 1326.35,
+    "chg_pct": -0.38
+   },
+   "JPY/KRW": {
+    "price": 8.23,
+    "chg_pct": -1.41
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 2.28,
+    "chg_5d_pct": 1.95
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 1.84,
+    "chg_5d_pct": 4.65
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 1.49,
+    "chg_5d_pct": 7.04
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 1.4,
+    "chg_5d_pct": 5.38
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": 0.93,
+    "chg_5d_pct": 3.83
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 0.76,
+    "chg_5d_pct": 1.32
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": -0.05,
+    "chg_5d_pct": 2.14
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": -0.27,
+    "chg_5d_pct": 3.61
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": -0.3,
+    "chg_5d_pct": 1.54
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -0.76,
+    "chg_5d_pct": 0.15
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": -1.37,
+    "chg_5d_pct": 0.76
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 254,
+   "decliners": 246,
+   "median_chg_pct": 0.04,
+   "top_gainers": [
+    {
+     "ticker": "BE",
+     "name": "Bloom Energy",
+     "chg_pct": 18.09
+    },
+    {
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "chg_pct": 9.57
+    },
+    {
+     "ticker": "PWR",
+     "name": "Quanta Services",
+     "chg_pct": 9.42
+    },
+    {
+     "ticker": "GLW",
+     "name": "Corning Inc.",
+     "chg_pct": 8.81
+    },
+    {
+     "ticker": "NCLH",
+     "name": "Norwegian Cruise Line Holdings",
+     "chg_pct": 8.73
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "CAH",
+     "name": "Cardinal Health",
+     "chg_pct": -5.53
+    },
+    {
+     "ticker": "CPRT",
+     "name": "Copart",
+     "chg_pct": -5.38
+    },
+    {
+     "ticker": "UHS",
+     "name": "Universal Health Services",
+     "chg_pct": -5.31
+    },
+    {
+     "ticker": "HCA",
+     "name": "HCA Healthcare",
+     "chg_pct": -4.98
+    },
+    {
+     "ticker": "OKTA",
+     "name": "Okta, Inc.",
+     "chg_pct": -4.59
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 상승 마감, 나스닥 +1.31%·VIX 12.3% 하락",
+  "summary": "S&P 500 +0.81%, 나스닥 +1.31%, 다우 +0.22%로 3대 지수가 모두 올랐고 VIX는 19.26으로 12.3% 내렸다. 기술·반도체 섹터가 가장 강했으며, 지수 상승폭에 비해 종목 상승·하락 수는 비슷했다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7404.2(+0.81%), 나스닥은 24800.05(+1.31%), 다우는 50935.33(+0.22%)로 마감했다. VIX는 19.26으로 12.3% 하락했다. 미 10년물 금리는 5.05로 2.66% 상승했다. 금리가 오른 가운데 변동성 지표는 내려갔다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "섹터 ETF 중 XLK(기술·반도체)가 +2.28%로 가장 강했고, XLI(산업재·방산) +1.84%, XLC(커뮤니케이션) +1.49%, XLE(에너지) +1.4%가 뒤따랐다. 반면 XLV(헬스케어)는 -1.37%, XLP(필수소비재)는 -0.76%로 약했다. 5일 기준으로는 XLC가 +7.04%로 가장 높았다."
+   },
+   {
+    "title": "시장 폭·개별 종목",
+    "body": "S&P 500 구성 종목 중 상승 254개, 하락 246개로 거의 균형을 이뤘고 중간값 등락률은 +0.04%였다. 상승 상위는 Bloom Energy +18.09%, Coherent +9.57%, Quanta Services +9.42%, Corning +8.81%였다. 하락 상위는 Cardinal Health -5.53%, Copart -5.38%, Universal Health Services -5.31%, HCA Healthcare -4.98%로 헬스케어 종목이 다수였다. 지수 상승이 일부 종목에 집중됐는지 여부는 데이터만으로 단정하기 어렵다."
+   },
+   {
+    "title": "체크포인트: 원자재·기타 자산",
+    "body": "WTI는 86.3으로 4.73% 올랐고 구리는 5.59로 2.42% 상승했다. 금은 3630.4로 0.97% 내렸고 은은 43.37로 1.04% 올랐다. DRAM은 4.76%, EWY는 2.96% 상승했고, 비트코인은 +1.31%, 이더리움은 +0.85%였다. USD/KRW는 1326.35로 0.38% 하락했다. 이들 움직임의 원인은 데이터상 확인되지 않는다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2660,
+    "out": 971,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-02 06:50"
+ }
+}
