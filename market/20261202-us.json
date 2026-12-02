@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261202",
+  "indicators": {
+   "S&P 500": {
+    "price": 7401.26,
+    "chg_pct": -0.04
+   },
+   "Nasdaq": {
+    "price": 24689.01,
+    "chg_pct": -0.45
+   },
+   "Dow Jones": {
+    "price": 51257.32,
+    "chg_pct": 0.63
+   },
+   "EWY": {
+    "price": 148.3,
+    "chg_pct": -0.5
+   },
+   "DRAM": {
+    "price": 41.96,
+    "chg_pct": -2.15
+   },
+   "VIX": {
+    "price": 18.38,
+    "chg_pct": -4.57
+   },
+   "US 10Y": {
+    "price": 5.08,
+    "chg_pct": 0.44
+   },
+   "Gold": {
+    "price": 3687.2,
+    "chg_pct": 1.64
+   },
+   "Silver": {
+    "price": 44.76,
+    "chg_pct": 4.6
+   },
+   "Copper": {
+    "price": 5.66,
+    "chg_pct": 2.83
+   },
+   "WTI": {
+    "price": 87.53,
+    "chg_pct": 1.3
+   },
+   "Bitcoin": {
+    "price": 59173.44,
+    "chg_pct": -0.75
+   },
+   "Ethereum": {
+    "price": 1656.11,
+    "chg_pct": -0.33
+   },
+   "USD/KRW": {
+    "price": 1325.57,
+    "chg_pct": 0.12
+   },
+   "JPY/KRW": {
+    "price": 8.22,
+    "chg_pct": -0.84
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": 1.69,
+    "chg_5d_pct": -0.48
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 1.39,
+    "chg_5d_pct": 2.53
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": 1.27,
+    "chg_5d_pct": -0.23
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 0.87,
+    "chg_5d_pct": 5.28
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": 0.65,
+    "chg_5d_pct": 1.96
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 0.53,
+    "chg_5d_pct": 0.76
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 0.51,
+    "chg_5d_pct": 5.74
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": -0.04,
+    "chg_5d_pct": 3.09
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": -0.27,
+    "chg_5d_pct": 2.77
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": -0.29,
+    "chg_5d_pct": 5.86
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": -0.89,
+    "chg_5d_pct": 4.44
+   }
+  ],
+  "sp500_breadth": {
+   "n": 498,
+   "advancers": 320,
+   "decliners": 177,
+   "median_chg_pct": 0.48,
+   "top_gainers": [
+    {
+     "ticker": "MRNA",
+     "name": "Moderna",
+     "chg_pct": 5.93
+    },
+    {
+     "ticker": "HUM",
+     "name": "Humana",
+     "chg_pct": 5.25
+    },
+    {
+     "ticker": "CRL",
+     "name": "Charles River Laboratories",
+     "chg_pct": 5.15
+    },
+    {
+     "ticker": "LII",
+     "name": "Lennox International",
+     "chg_pct": 4.98
+    },
+    {
+     "ticker": "PWR",
+     "name": "Quanta Services",
+     "chg_pct": 4.19
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "ARE",
+     "name": "Alexandria Real Estate Equities",
+     "chg_pct": -8.65
+    },
+    {
+     "ticker": "SWKS",
+     "name": "Skyworks Solutions",
+     "chg_pct": -8.36
+    },
+    {
+     "ticker": "F",
+     "name": "Ford Motor Company",
+     "chg_pct": -6.9
+    },
+    {
+     "ticker": "NTAP",
+     "name": "NetApp",
+     "chg_pct": -6.78
+    },
+    {
+     "ticker": "ADI",
+     "name": "Analog Devices",
+     "chg_pct": -4.72
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "다우 상승·나스닥 하락, 기술주 약세 속 방어 섹터와 원자재 강세",
+  "summary": "S&P 500은 -0.04%로 보합권, 나스닥은 -0.45%, 다우는 +0.63%였다. 기술·반도체 섹터가 내린 반면 헬스케어·유틸리티·필수소비재가 올랐고 금·은·구리가 큰 폭으로 상승했다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7401.26(-0.04%), 나스닥은 24689.01(-0.45%), 다우존스는 51257.32(+0.63%)로 마감했다. VIX는 18.38로 4.57% 하락했다. 미국 10년물 금리는 5.08으로 0.44% 상승했다.ADRAM ETF는 -2.15%, EWY는 -0.5%였다.</br>"
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "1일 기준 헬스케어(XLV) +1.69%, 유틸리티·원전(XLU) +1.39%, 필수소비재(XLP) +1.27%가 상위였다. 기술·반도체(XLK)는 -0.89%, 커뮤니케이션(XLC)은 -0.29%, 소재·화학(XLB)은 -0.27%로 약했다. 5일 기준으로는 커뮤니케이션 +5.86%, 산업재·방산 +5.74%, 에너지 +5.28%, 기술·반도체 +4.44%가 높아 단기 상승 폭과 당일 흐름이 엇갈렸다."
+   },
+   {
+    "title": "시장 폭·종목",
+    "body": "S&P 500 498개 종목 중 상승은 320개, 하락은 177개였고 중앙값 등락률은 +0.48%였다. 지수보다 개별 종목의 상승 분포가 넓었다. 상승 상위는 Moderna +5.93%, Humana +5.25%, Charles River Laboratories +5.15%였다. 하락 상위는 Alexandria Real Estate Equities -8.65%, Skyworks Solutions -8.36%, Ford Motor Company -6.9%였으며, 이들 움직임의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "원자재·환율·가상자산",
+    "body": "금은 3687.2로 +1.64%, 은은 44.76으로 +4.6%, 구리는 5.66으로 +2.83%, WTI는 87.53으로 +1.3% 올랐다. 비트코인은 -0.75%, 이더리움은 -0.33%였다. USD/KRW는 1325.57(+0.12%), JPY/KRW는 8.22(-0.84%)였다. 원자재 급등의 원인은 데이터상 확인되지 않는다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2649,
+    "out": 974,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-03 06:50"
+ }
+}
