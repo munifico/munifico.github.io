@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261204",
+  "indicators": {
+   "S&P 500": {
+    "price": 7297.07,
+    "chg_pct": -1.47
+   },
+   "Nasdaq": {
+    "price": 24186.78,
+    "chg_pct": -2.37
+   },
+   "Dow Jones": {
+    "price": 50760.79,
+    "chg_pct": -0.77
+   },
+   "EWY": {
+    "price": 148.08,
+    "chg_pct": -4.58
+   },
+   "DRAM": {
+    "price": 42.23,
+    "chg_pct": -5.25
+   },
+   "VIX": {
+    "price": 21.67,
+    "chg_pct": 17.39
+   },
+   "US 10Y": {
+    "price": 5.02,
+    "chg_pct": -1.06
+   },
+   "Gold": {
+    "price": 3814.9,
+    "chg_pct": 1.17
+   },
+   "Silver": {
+    "price": 46.4,
+    "chg_pct": 1.03
+   },
+   "Copper": {
+    "price": 5.66,
+    "chg_pct": 0.75
+   },
+   "WTI": {
+    "price": 83.03,
+    "chg_pct": -1.58
+   },
+   "Bitcoin": {
+    "price": 47958.27,
+    "chg_pct": -9.1
+   },
+   "Ethereum": {
+    "price": 1500.56,
+    "chg_pct": -6.85
+   },
+   "USD/KRW": {
+    "price": 1316.69,
+    "chg_pct": -0.67
+   },
+   "JPY/KRW": {
+    "price": 8.17,
+    "chg_pct": -0.96
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": 1.57,
+    "chg_5d_pct": 0.64
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 1.07,
+    "chg_5d_pct": 0.5
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": 1.0,
+    "chg_5d_pct": -0.06
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": 0.75,
+    "chg_5d_pct": 0.84
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 0.13,
+    "chg_5d_pct": 2.01
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": -0.27,
+    "chg_5d_pct": -1.24
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": -0.54,
+    "chg_5d_pct": 1.55
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": -0.55,
+    "chg_5d_pct": 0.51
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": -0.68,
+    "chg_5d_pct": -0.02
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": -0.96,
+    "chg_5d_pct": 3.07
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": -3.76,
+    "chg_5d_pct": 0.41
+   }
+  ],
+  "sp500_breadth": {
+   "n": 498,
+   "advancers": 275,
+   "decliners": 222,
+   "median_chg_pct": 0.24,
+   "top_gainers": [
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "chg_pct": 8.31
+    },
+    {
+     "ticker": "AKAM",
+     "name": "Akamai Technologies",
+     "chg_pct": 7.28
+    },
+    {
+     "ticker": "ULTA",
+     "name": "Ulta Beauty",
+     "chg_pct": 5.88
+    },
+    {
+     "ticker": "F",
+     "name": "Ford Motor Company",
+     "chg_pct": 5.83
+    },
+    {
+     "ticker": "COO",
+     "name": "Cooper Companies (The)",
+     "chg_pct": 5.68
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "chg_pct": -9.53
+    },
+    {
+     "ticker": "ORCL",
+     "name": "Oracle Corporation",
+     "chg_pct": -9.44
+    },
+    {
+     "ticker": "MPWR",
+     "name": "Monolithic Power Systems",
+     "chg_pct": -8.12
+    },
+    {
+     "ticker": "AMD",
+     "name": "Advanced Micro Devices",
+     "chg_pct": -8.01
+    },
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "chg_pct": -7.82
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 기술주 급락에 3대 지수 동반 하락, VIX 17.39% 급등",
+  "summary": "S&P 500은 -1.47%, 나스닥은 -2.37%, 다우는 -0.77%로 마감했다. 기술·반도체 섹터가 -3.76%로 하락을 주도했고 VIX는 21.67로 올랐다. 다만 S&P 500 종목 중 상승 종목이 하락 종목보다 많았다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7297.07(-1.47%), 나스닥은 24186.78(-2.37%), 다우존스는 50760.79(-0.77%)로 마감했다. 나스닥의 낙폭이 가장 컸다. VIX는 21.67로 17.39% 상승했다. 미 10년물 금리는 5.02로 -1.06% 움직였다."
+   },
+   {
+    "title": "섹터",
+    "body": "섹터 ETF 중 기술·반도체(XLK)가 -3.76%로 가장 크게 하락했다. 산업재·방산(XLI)은 -0.96%, 경기소비재(XLY)는 -0.68%로 뒤를 이었다. 반면 헬스케어(XLV) +1.57%, 부동산·리츠(XLRE) +1.07%, 필수소비재(XLP) +1.00%가 상승했다. 5일 기준으로는 산업재·방산이 +3.07%, 에너지가 +2.01%였다."
+   },
+   {
+    "title": "시장 폭·종목",
+    "body": "S&P 500 498개 종목 중 상승은 275개, 하락은 222개였고 중앙값 등락률은 +0.24%였다. 지수 낙폭에 비해 시장 폭은 나쁘지 않아 하락이 대형 기술주에 집중된 모습이다. 하락률 상위는 Coherent(-9.53%), Oracle(-9.44%), Monolithic Power Systems(-8.12%), AMD(-8.01%), Broadcom(-7.82%) 순이었다. 상승률 상위는 Fortinet(+8.31%), Akamai(+7.28%), Ulta Beauty(+5.88%) 등이었다. 이 움직임의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "체크포인트",
+    "body": "반도체 관련 지표인 DRAM은 -5.25%, EWY는 -4.58%로 기술주 약세와 같은 방향이었다. 비트코인은 -9.1%, 이더리움은 -6.85%로 크게 하락했다. 금은 +1.17%, 은은 +1.03%, 구리는 +0.75%로 올랐고 WTI는 -1.58%였다. USD/KRW는 1316.69(-0.67%)였다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2665,
+    "out": 972,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-05 06:50"
+ }
+}
