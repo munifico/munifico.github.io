@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261207",
+  "indicators": {
+   "S&P 500": {
+    "price": 7222.54,
+    "chg_pct": -1.02
+   },
+   "Nasdaq": {
+    "price": 23826.04,
+    "chg_pct": -1.49
+   },
+   "Dow Jones": {
+    "price": 50420.61,
+    "chg_pct": -0.67
+   },
+   "EWY": {
+    "price": 144.15,
+    "chg_pct": -2.65
+   },
+   "DRAM": {
+    "price": 39.56,
+    "chg_pct": -6.32
+   },
+   "VIX": {
+    "price": 23.26,
+    "chg_pct": 7.34
+   },
+   "US 10Y": {
+    "price": 5.0,
+    "chg_pct": -0.36
+   },
+   "Gold": {
+    "price": 3802.9,
+    "chg_pct": 0.52
+   },
+   "Silver": {
+    "price": 45.46,
+    "chg_pct": -0.5
+   },
+   "Copper": {
+    "price": 5.58,
+    "chg_pct": -0.04
+   },
+   "WTI": {
+    "price": 81.27,
+    "chg_pct": -2.26
+   },
+   "Bitcoin": {
+    "price": 47602.15,
+    "chg_pct": 2.57
+   },
+   "Ethereum": {
+    "price": 1449.74,
+    "chg_pct": 1.29
+   },
+   "USD/KRW": {
+    "price": 1312.43,
+    "chg_pct": -0.3
+   },
+   "JPY/KRW": {
+    "price": 8.16,
+    "chg_pct": -0.19
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 1.74,
+    "chg_5d_pct": 0.59
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": -0.02,
+    "chg_5d_pct": 1.11
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -0.18,
+    "chg_5d_pct": 1.36
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": -0.35,
+    "chg_5d_pct": -1.09
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": -0.38,
+    "chg_5d_pct": 1.14
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": -0.56,
+    "chg_5d_pct": 1.38
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": -0.67,
+    "chg_5d_pct": 0.43
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": -1.65,
+    "chg_5d_pct": -0.23
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": -2.18,
+    "chg_5d_pct": -2.46
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": -2.19,
+    "chg_5d_pct": -0.02
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": -2.23,
+    "chg_5d_pct": -2.85
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 133,
+   "decliners": 363,
+   "median_chg_pct": -0.81,
+   "top_gainers": [
+    {
+     "ticker": "COIN",
+     "name": "Coinbase",
+     "chg_pct": 7.92
+    },
+    {
+     "ticker": "CHTR",
+     "name": "Charter Communications",
+     "chg_pct": 6.47
+    },
+    {
+     "ticker": "DASH",
+     "name": "DoorDash",
+     "chg_pct": 5.37
+    },
+    {
+     "ticker": "DXCM",
+     "name": "Dexcom",
+     "chg_pct": 5.12
+    },
+    {
+     "ticker": "META",
+     "name": "Meta Platforms",
+     "chg_pct": 3.98
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "SNDK",
+     "name": "Sandisk",
+     "chg_pct": -11.35
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla, Inc.",
+     "chg_pct": -10.36
+    },
+    {
+     "ticker": "BE",
+     "name": "Bloom Energy",
+     "chg_pct": -9.39
+    },
+    {
+     "ticker": "VRT",
+     "name": "Vertiv",
+     "chg_pct": -8.76
+    },
+    {
+     "ticker": "OKTA",
+     "name": "Okta, Inc.",
+     "chg_pct": -8.61
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 3대 지수 동반 하락, 나스닥 -1.49%·VIX 23.26 상승",
+  "summary": "S&P 500은 -1.02%, 나스닥은 -1.49%, 다우는 -0.67%로 마감했고 VIX는 7.34% 올랐다. 기술·반도체와 경기소비재, 산업재 ETF가 약세였고 S&P 500 종목 중 363개가 하락했다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7222.54(-1.02%), 나스닥은 23826.04(-1.49%), 다우는 50420.61(-0.67%)로 마감했다. VIX는 23.26으로 7.34% 상승했다. 미국 10년물 금리는 5.0으로 -0.36% 변동했다. 지수 하락의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "기술·반도체(XLK)가 -2.23%로 가장 약했고 산업재·방산(XLI) -2.19%, 경기소비재(XLY) -2.18%가 뒤를 이었다. 반면 커뮤니케이션(XLC)은 +1.74%로 11개 섹터 중 유일하게 1% 넘게 올랐다. 5일 기준으로는 유틸리티·원전(XLU) +1.38%, 필수소비재(XLP) +1.36%가 강했고 기술·반도체(XLK)는 -2.85%, 경기소비재(XLY)는 -2.46%였다."
+   },
+   {
+    "title": "시장 폭·종목",
+    "body": "S&P 500 500개 종목 중 상승은 133개, 하락은 363개였고 중앙값 등락률은 -0.81%였다. 상승 상위는 Coinbase +7.92%, Charter Communications +6.47%, DoorDash +5.37% 순이었다. 하락 상위는 Sandisk -11.35%, Tesla -10.36%, Bloom Energy -9.39%, Vertiv -8.76% 순이었다."
+   },
+   {
+    "title": "반도체·원자재·가상자산·환율",
+    "body": "DRAM은 -6.32%, EWY는 -2.65%로 낙폭이 컸다. WTI는 81.27로 -2.26% 하락했고 금은 3802.9로 +0.52%, 은은 -0.5%, 구리는 -0.04%였다. 비트코인은 +2.57%, 이더리움은 +1.29%였으며 USD/KRW는 1312.43으로 -0.3% 변동했다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2646,
+    "out": 895,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-08 06:50"
+ }
+}
