@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261208",
+  "indicators": {
+   "S&P 500": {
+    "price": 7257.08,
+    "chg_pct": 0.48
+   },
+   "Nasdaq": {
+    "price": 24026.11,
+    "chg_pct": 0.84
+   },
+   "Dow Jones": {
+    "price": 50738.8,
+    "chg_pct": 0.63
+   },
+   "EWY": {
+    "price": 146.53,
+    "chg_pct": 1.65
+   },
+   "DRAM": {
+    "price": 39.82,
+    "chg_pct": 0.66
+   },
+   "VIX": {
+    "price": 21.83,
+    "chg_pct": -6.15
+   },
+   "US 10Y": {
+    "price": 5.0,
+    "chg_pct": 0.0
+   },
+   "Gold": {
+    "price": 3779.7,
+    "chg_pct": -0.13
+   },
+   "Silver": {
+    "price": 45.2,
+    "chg_pct": 1.27
+   },
+   "Copper": {
+    "price": 5.59,
+    "chg_pct": 2.16
+   },
+   "WTI": {
+    "price": 82.34,
+    "chg_pct": 0.92
+   },
+   "Bitcoin": {
+    "price": 47449.35,
+    "chg_pct": 0.1
+   },
+   "Ethereum": {
+    "price": 1434.34,
+    "chg_pct": -0.54
+   },
+   "USD/KRW": {
+    "price": 1318.15,
+    "chg_pct": 0.17
+   },
+   "JPY/KRW": {
+    "price": 8.18,
+    "chg_pct": -0.11
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 1.69,
+    "chg_5d_pct": 0.79
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 1.48,
+    "chg_5d_pct": -3.62
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 0.27,
+    "chg_5d_pct": -0.68
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": 0.21,
+    "chg_5d_pct": -0.83
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": -0.08,
+    "chg_5d_pct": -1.91
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": -0.12,
+    "chg_5d_pct": -3.48
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": -0.13,
+    "chg_5d_pct": 2.38
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": -0.27,
+    "chg_5d_pct": 1.17
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -0.51,
+    "chg_5d_pct": 1.61
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": -1.0,
+    "chg_5d_pct": -0.39
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": -1.14,
+    "chg_5d_pct": -1.1
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 222,
+   "decliners": 276,
+   "median_chg_pct": -0.21,
+   "top_gainers": [
+    {
+     "ticker": "CHTR",
+     "name": "Charter Communications",
+     "chg_pct": 11.48
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin",
+     "chg_pct": 11.4
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "chg_pct": 9.6
+    },
+    {
+     "ticker": "CMCSA",
+     "name": "Comcast",
+     "chg_pct": 8.55
+    },
+    {
+     "ticker": "DDOG",
+     "name": "Datadog",
+     "chg_pct": 8.15
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "AZO",
+     "name": "AutoZone",
+     "chg_pct": -6.74
+    },
+    {
+     "ticker": "JKHY",
+     "name": "Jack Henry & Associates",
+     "chg_pct": -6.47
+    },
+    {
+     "ticker": "ALB",
+     "name": "Albemarle Corporation",
+     "chg_pct": -5.58
+    },
+    {
+     "ticker": "OTIS",
+     "name": "Otis Worldwide",
+     "chg_pct": -5.41
+    },
+    {
+     "ticker": "FISV",
+     "name": "Fiserv",
+     "chg_pct": -4.35
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 3대 지수 동반 상승, VIX 6.15% 하락… 상승 종목 수는 하락보다 적어",
+  "summary": "S&P 500은 0.48%, 나스닥은 0.84%, 다우는 0.63% 올랐고 VIX는 21.83으로 6.15% 내렸다. 지수는 올랐지만 S&P 500 구성 종목 중 상승 222개, 하락 276개로 하락 종목이 더 많았다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7257.08(+0.48%), 나스닥은 24026.11(+0.84%), 다우존스는 50738.8(+0.63%)로 마감했다. VIX는 21.83으로 6.15% 하락했다. 미국 10년물 금리는 5.0%로 변동이 없었다. EWY는 1.65% 상승했고 DRAM은 0.66% 올랐다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "1일 기준 커뮤니케이션(XLC)이 1.69%, 기술·반도체(XLK)가 1.48% 올라 상승을 이끌었다. 소재·화학(XLB)은 -1.14%, 유틸리티·원전(XLU)은 -1.0%로 부진했다. 기술·반도체는 5일 기준으로는 -3.62%, 경기소비재(XLY)는 -3.48%로 약세가 이어진 상태다. 헬스케어는 5일 +2.38%를 기록했으나 1일은 -0.13%였다."
+   },
+   {
+    "title": "시장 폭·개별 종목",
+    "body": "S&P 500 500개 종목 중 상승은 222개, 하락은 276개이고 종목 등락률 중앙값은 -0.21%다. 상승 상위는 Charter Communications(+11.48%), AppLovin(+11.4%), Fortinet(+9.6%), Comcast(+8.55%), Datadog(+8.15%)였다. 하락 상위는 AutoZone(-6.74%), Jack Henry & Associates(-6.47%), Albemarle(-5.58%), Otis Worldwide(-5.41%), Fiserv(-4.35%)였다. 개별 종목 급등락의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "원자재·환율·가상자산",
+    "body": "구리는 2.16%, 은은 1.27%, WTI는 0.92% 올랐고 금은 0.13% 내렸다. 비트코인은 0.1% 올랐고 이더리움은 0.54% 내렸다. USD/KRW는 1318.15로 0.17% 올랐고 JPY/KRW는 8.18로 0.11% 내렸다. 이들 움직임의 원인은 데이터상 확인되지 않는다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2649,
+    "out": 971,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-09 06:50"
+ }
+}
