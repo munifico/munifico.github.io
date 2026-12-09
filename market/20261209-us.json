@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261209",
+  "indicators": {
+   "S&P 500": {
+    "price": 7258.07,
+    "chg_pct": 0.01
+   },
+   "Nasdaq": {
+    "price": 24063.38,
+    "chg_pct": 0.16
+   },
+   "Dow Jones": {
+    "price": 50735.17,
+    "chg_pct": -0.01
+   },
+   "EWY": {
+    "price": 150.86,
+    "chg_pct": 2.96
+   },
+   "DRAM": {
+    "price": 42.08,
+    "chg_pct": 5.68
+   },
+   "VIX": {
+    "price": 20.73,
+    "chg_pct": -5.04
+   },
+   "US 10Y": {
+    "price": 4.94,
+    "chg_pct": -1.34
+   },
+   "Gold": {
+    "price": 3860.8,
+    "chg_pct": 1.68
+   },
+   "Silver": {
+    "price": 47.17,
+    "chg_pct": 4.99
+   },
+   "Copper": {
+    "price": 5.69,
+    "chg_pct": 3.34
+   },
+   "WTI": {
+    "price": 82.29,
+    "chg_pct": 0.0
+   },
+   "Bitcoin": {
+    "price": 49915.21,
+    "chg_pct": 5.53
+   },
+   "Ethereum": {
+    "price": 1502.43,
+    "chg_pct": 5.15
+   },
+   "USD/KRW": {
+    "price": 1318.15,
+    "chg_pct": 0.49
+   },
+   "JPY/KRW": {
+    "price": 8.16,
+    "chg_pct": -0.23
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": 1.27,
+    "chg_5d_pct": 0.43
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 1.09,
+    "chg_5d_pct": -1.35
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 0.83,
+    "chg_5d_pct": -1.95
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 0.29,
+    "chg_5d_pct": 0.94
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 0.26,
+    "chg_5d_pct": -1.29
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 0.0,
+    "chg_5d_pct": -1.75
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": -0.3,
+    "chg_5d_pct": -1.77
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": -0.38,
+    "chg_5d_pct": 0.7
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": -0.41,
+    "chg_5d_pct": -3.83
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -0.64,
+    "chg_5d_pct": -0.31
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": -0.7,
+    "chg_5d_pct": -0.02
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 241,
+   "decliners": 258,
+   "median_chg_pct": -0.06,
+   "top_gainers": [
+    {
+     "ticker": "MU",
+     "name": "Micron Technology",
+     "chg_pct": 11.11
+    },
+    {
+     "ticker": "SNPS",
+     "name": "Synopsys",
+     "chg_pct": 8.94
+    },
+    {
+     "ticker": "COIN",
+     "name": "Coinbase",
+     "chg_pct": 8.84
+    },
+    {
+     "ticker": "HOOD",
+     "name": "Robinhood Markets",
+     "chg_pct": 7.16
+    },
+    {
+     "ticker": "CMG",
+     "name": "Chipotle Mexican Grill",
+     "chg_pct": 6.95
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "OKTA",
+     "name": "Okta, Inc.",
+     "chg_pct": -6.67
+    },
+    {
+     "ticker": "NTRS",
+     "name": "Northern Trust",
+     "chg_pct": -6.49
+    },
+    {
+     "ticker": "ADBE",
+     "name": "Adobe Inc.",
+     "chg_pct": -5.66
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "chg_pct": -4.74
+    },
+    {
+     "ticker": "CRM",
+     "name": "Salesforce",
+     "chg_pct": -4.7
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 지수 보합 마감, 반도체·소재 강세와 VIX 하락",
+  "summary": "S&P 500은 0.01%, 나스닥은 0.16% 오르고 다우는 0.01% 내려 지수는 사실상 보합이었다. VIX는 5.04% 하락한 20.73이었고, 반도체와 원자재, 가상자산이 강세를 보였다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7258.07로 0.01% 상승, 나스닥은 24063.38로 0.16% 상승, 다우존스는 50735.17로 0.01% 하락했다. VIX는 20.73으로 5.04% 내렸다. 미국 10년물 금리는 4.94로 1.34% 하락했다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "섹터 ETF 중 소재(XLB)가 1.27%, 산업재(XLI)가 1.09%, 기술(XLK)이 0.83% 올라 상위를 차지했다. 반면 헬스케어(XLV)는 0.70%, 필수소비재(XLP)는 0.64%, 경기소비재(XLY)는 0.41% 하락했다. 경기소비재는 5일 기준으로 3.83% 내려 하락폭이 가장 컸다."
+   },
+   {
+    "title": "시장 폭·종목",
+    "body": "S&P 500 구성 종목 중 상승은 241개, 하락은 258개였고 중앙값 등락률은 -0.06%였다. 상승률 상위는 Micron Technology 11.11%, Synopsys 8.94%, Coinbase 8.84% 순이었다. 하락률 상위는 Okta -6.67%, Northern Trust -6.49%, Adobe -5.66% 순이었다. 개별 종목 움직임의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "반도체·원자재·가상자산",
+    "body": "DRAM은 5.68%, EWY는 2.96% 상승했다. 금 1.68%, 은 4.99%, 구리 3.34%가 올랐고 WTI는 82.29로 변동이 없었다. 비트코인은 5.53%, 이더리움은 5.15% 상승했다. 원/달러는 1318.15로 0.49% 올랐다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2655,
+    "out": 804,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-10 06:50"
+ }
+}
