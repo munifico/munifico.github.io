@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261210",
+  "indicators": {
+   "S&P 500": {
+    "price": 7046.57,
+    "chg_pct": -2.91
+   },
+   "Nasdaq": {
+    "price": 23334.34,
+    "chg_pct": -3.03
+   },
+   "Dow Jones": {
+    "price": 49148.59,
+    "chg_pct": -3.13
+   },
+   "EWY": {
+    "price": 142.93,
+    "chg_pct": -5.26
+   },
+   "DRAM": {
+    "price": 39.62,
+    "chg_pct": -5.85
+   },
+   "VIX": {
+    "price": 26.23,
+    "chg_pct": 26.53
+   },
+   "US 10Y": {
+    "price": 4.93,
+    "chg_pct": -0.16
+   },
+   "Gold": {
+    "price": 3707.3,
+    "chg_pct": -2.49
+   },
+   "Silver": {
+    "price": 43.45,
+    "chg_pct": -4.44
+   },
+   "Copper": {
+    "price": 5.51,
+    "chg_pct": -1.24
+   },
+   "WTI": {
+    "price": 81.43,
+    "chg_pct": -0.71
+   },
+   "Bitcoin": {
+    "price": 47327.25,
+    "chg_pct": -6.13
+   },
+   "Ethereum": {
+    "price": 1458.7,
+    "chg_pct": -3.37
+   },
+   "USD/KRW": {
+    "price": 1329.52,
+    "chg_pct": 0.93
+   },
+   "JPY/KRW": {
+    "price": 8.21,
+    "chg_pct": 0.14
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -1.62,
+    "chg_5d_pct": -1.95
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": -1.63,
+    "chg_5d_pct": 0.83
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": -1.64,
+    "chg_5d_pct": -1.66
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": -1.88,
+    "chg_5d_pct": -1.18
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": -1.92,
+    "chg_5d_pct": -3.96
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": -2.01,
+    "chg_5d_pct": -5.31
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": -2.27,
+    "chg_5d_pct": -1.58
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": -2.72,
+    "chg_5d_pct": -3.41
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": -3.63,
+    "chg_5d_pct": -5.71
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": -3.92,
+    "chg_5d_pct": -4.69
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": -4.15,
+    "chg_5d_pct": -7.71
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 28,
+   "decliners": 472,
+   "median_chg_pct": -2.77,
+   "top_gainers": [
+    {
+     "ticker": "SKYD",
+     "name": "Skydance",
+     "chg_pct": 7.44
+    },
+    {
+     "ticker": "CPRT",
+     "name": "Copart",
+     "chg_pct": 4.48
+    },
+    {
+     "ticker": "AZO",
+     "name": "AutoZone",
+     "chg_pct": 2.65
+    },
+    {
+     "ticker": "BG",
+     "name": "Bunge Global",
+     "chg_pct": 2.37
+    },
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "chg_pct": 1.99
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "CIEN",
+     "name": "Ciena",
+     "chg_pct": -11.61
+    },
+    {
+     "ticker": "URI",
+     "name": "United Rentals",
+     "chg_pct": -10.24
+    },
+    {
+     "ticker": "AMAT",
+     "name": "Applied Materials",
+     "chg_pct": -8.92
+    },
+    {
+     "ticker": "PFG",
+     "name": "Principal Financial Group",
+     "chg_pct": -8.71
+    },
+    {
+     "ticker": "SNDK",
+     "name": "Sandisk",
+     "chg_pct": -8.55
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 3대 지수 일제히 3% 안팎 급락, VIX 26.53% 급등",
+  "summary": "S&P 500은 -2.91%, 나스닥은 -3.03%, 다우는 -3.13%로 마감했다. 변동성지수(VIX)는 26.23으로 26.53% 올랐고, 11개 섹터 ETF가 모두 하락했다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7046.57(-2.91%), 나스닥은 23334.34(-3.03%), 다우존스는 49148.59(-3.13%)로 마감했다. VIX는 26.23으로 26.53% 상승했다. EWY는 -5.26%, DRAM은 -5.85%로 지수보다 낙폭이 컸다. 데이터상 하락의 원인은 확인되지 않는다."
+   },
+   {
+    "title": "섹터",
+    "body": "11개 섹터 ETF가 모두 내렸다. 기술·반도체(XLK)가 -4.15%로 가장 크게 하락했고, 소재·화학(XLB)이 -3.92%, 산업재·방산(XLI)이 -3.63%로 뒤를 이었다. 필수소비재(XLP)는 -1.62%로 낙폭이 가장 작았다. XLK의 5일 등락률은 -7.71%, XLI는 -5.71%다."
+   },
+   {
+    "title": "시장 폭",
+    "body": "S&P 500 종목 500개 중 상승은 28개, 하락은 472개였고 중앙값 등락률은 -2.77%였다. 상승 상위는 Skydance(7.44%), Copart(4.48%), AutoZone(2.65%) 순이었고 Broadcom도 1.99% 올랐다. 하락 상위는 Ciena(-11.61%), United Rentals(-10.24%), Applied Materials(-8.92%) 순이었다. 개별 종목 등락의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "체크포인트: 자산·환율",
+    "body": "미국 10년물 금리는 4.93으로 -0.16% 변동했다. 금은 -2.49%, 은은 -4.44%, 구리는 -1.24%, WTI는 -0.71%였다. 비트코인은 -6.13%, 이더리움은 -3.37%를 기록했다. USD/KRW는 1329.52로 0.93% 상승했다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2637,
+    "out": 842,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-11 06:50"
+ }
+}
