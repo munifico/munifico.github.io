@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261211",
+  "indicators": {
+   "S&P 500": {
+    "price": 7066.17,
+    "chg_pct": 0.28
+   },
+   "Nasdaq": {
+    "price": 23587.96,
+    "chg_pct": 1.09
+   },
+   "Dow Jones": {
+    "price": 48993.88,
+    "chg_pct": -0.31
+   },
+   "EWY": {
+    "price": 142.39,
+    "chg_pct": -0.38
+   },
+   "DRAM": {
+    "price": 40.35,
+    "chg_pct": 1.84
+   },
+   "VIX": {
+    "price": 23.25,
+    "chg_pct": -11.36
+   },
+   "US 10Y": {
+    "price": 4.88,
+    "chg_pct": -0.93
+   },
+   "Gold": {
+    "price": 3751.1,
+    "chg_pct": 0.14
+   },
+   "Silver": {
+    "price": 43.94,
+    "chg_pct": 0.1
+   },
+   "Copper": {
+    "price": 5.49,
+    "chg_pct": 0.29
+   },
+   "WTI": {
+    "price": 76.94,
+    "chg_pct": -6.07
+   },
+   "Bitcoin": {
+    "price": 46715.41,
+    "chg_pct": -0.34
+   },
+   "Ethereum": {
+    "price": 1443.37,
+    "chg_pct": -0.32
+   },
+   "USD/KRW": {
+    "price": 1324.84,
+    "chg_pct": 0.59
+   },
+   "JPY/KRW": {
+    "price": 8.19,
+    "chg_pct": 0.14
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 1.32,
+    "chg_5d_pct": 2.73
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 1.21,
+    "chg_5d_pct": -2.95
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": 0.8,
+    "chg_5d_pct": -3.9
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 0.66,
+    "chg_5d_pct": -4.17
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 0.46,
+    "chg_5d_pct": -1.78
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": 0.22,
+    "chg_5d_pct": -5.19
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": -0.1,
+    "chg_5d_pct": -3.19
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": -0.66,
+    "chg_5d_pct": -3.79
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -0.7,
+    "chg_5d_pct": -3.61
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": -2.5,
+    "chg_5d_pct": -5.85
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": -4.81,
+    "chg_5d_pct": -6.5
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 242,
+   "decliners": 256,
+   "median_chg_pct": -0.07,
+   "top_gainers": [
+    {
+     "ticker": "UAL",
+     "name": "United Airlines Holdings",
+     "chg_pct": 10.81
+    },
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "chg_pct": 8.72
+    },
+    {
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "chg_pct": 6.96
+    },
+    {
+     "ticker": "LUV",
+     "name": "Southwest Airlines",
+     "chg_pct": 6.84
+    },
+    {
+     "ticker": "TER",
+     "name": "Teradyne",
+     "chg_pct": 6.78
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "DELL",
+     "name": "Dell Technologies",
+     "chg_pct": -8.85
+    },
+    {
+     "ticker": "PFG",
+     "name": "Principal Financial Group",
+     "chg_pct": -8.63
+    },
+    {
+     "ticker": "APA",
+     "name": "APA Corporation",
+     "chg_pct": -8.26
+    },
+    {
+     "ticker": "HAL",
+     "name": "Halliburton",
+     "chg_pct": -7.97
+    },
+    {
+     "ticker": "CF",
+     "name": "CF Industries",
+     "chg_pct": -7.39
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "나스닥 1.09% 상승·다우 0.31% 하락, VIX 11.36% 급락과 WTI 6.07% 하락",
+  "summary": "미국 증시는 지수별로 엇갈렸다. 나스닥과 S&P 500은 올랐고 다우는 내렸으며, VIX와 WTI는 크게 하락했다. 에너지 섹터가 가장 약했고 커뮤니케이션과 기술 섹터가 강했다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7066.17로 0.28% 올랐고 나스닥은 23587.96으로 1.09% 올랐다. 다우존스는 48993.88로 0.31% 내렸다. VIX는 23.25로 11.36% 하락했고 미국 10년물 금리는 4.88로 0.93% 내렸다. 달러/원은 1324.84로 0.59% 올랐다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "1일 기준 커뮤니케이션(XLC)이 1.32%, 기술·반도체(XLK)가 1.21%, 경기소비재(XLY)가 0.8% 올랐다. 반면 에너지(XLE)는 4.81%, 유틸리티·원전(XLU)은 2.5% 내렸다. 기술·반도체는 5일 기준으로는 2.95% 하락 상태여서 이날 상승이 그 낙폭 안에서 나타났다. 커뮤니케이션은 5일 기준 2.73% 상승으로 5일 수익률이 플러스인 유일한 섹터였다."
+   },
+   {
+    "title": "시장 폭·개별 종목",
+    "body": "S&P 500 종목 중 상승은 242개, 하락은 256개이고 중앙값 등락률은 -0.07%였다. 지수는 올랐지만 종목 단위 폭은 중립에서 소폭 약세였다. 상승 상위는 유나이티드항공 10.81%, 브로드컴 8.72%, 코히런트 6.96% 순이었다. 하락 상위는 델 -8.85%, 프린시펄파이낸셜 -8.63%, APA -8.26%, 핼리버튼 -7.97%였다."
+   },
+   {
+    "title": "원자재·기타 자산",
+    "body": "WTI는 76.94로 6.07% 하락해 에너지 섹터 약세와 같은 방향이었다. 에너지 업종인 APA와 핼리버튼도 하락 상위에 올랐다. 다만 유가 하락의 원인은 데이터상 확인되지 않는다. 금은 0.14%, 구리는 0.29% 올랐고 비트코인은 0.34%, 이더리움은 0.32% 내렸다. EWY는 0.38% 내렸고 DRAM은 1.84% 올랐다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2646,
+    "out": 976,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-12 06:50"
+ }
+}
