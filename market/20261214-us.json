@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261214",
+  "indicators": {
+   "S&P 500": {
+    "price": 6984.58,
+    "chg_pct": -1.15
+   },
+   "Nasdaq": {
+    "price": 23308.75,
+    "chg_pct": -1.18
+   },
+   "Dow Jones": {
+    "price": 48499.55,
+    "chg_pct": -1.01
+   },
+   "EWY": {
+    "price": 139.47,
+    "chg_pct": -2.05
+   },
+   "DRAM": {
+    "price": 39.39,
+    "chg_pct": -2.38
+   },
+   "VIX": {
+    "price": 24.61,
+    "chg_pct": 5.85
+   },
+   "US 10Y": {
+    "price": 4.86,
+    "chg_pct": -0.49
+   },
+   "Gold": {
+    "price": 3682.7,
+    "chg_pct": -1.63
+   },
+   "Silver": {
+    "price": 41.99,
+    "chg_pct": -3.02
+   },
+   "Copper": {
+    "price": 5.3,
+    "chg_pct": -1.58
+   },
+   "WTI": {
+    "price": 77.51,
+    "chg_pct": 0.4
+   },
+   "Bitcoin": {
+    "price": 46466.54,
+    "chg_pct": -2.35
+   },
+   "Ethereum": {
+    "price": 1427.56,
+    "chg_pct": -2.86
+   },
+   "USD/KRW": {
+    "price": 1324.32,
+    "chg_pct": -0.12
+   },
+   "JPY/KRW": {
+    "price": 8.16,
+    "chg_pct": -0.5
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 0.81,
+    "chg_5d_pct": -4.55
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": 0.14,
+    "chg_5d_pct": -1.62
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": -0.07,
+    "chg_5d_pct": -1.47
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -0.26,
+    "chg_5d_pct": -3.68
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": -0.59,
+    "chg_5d_pct": -3.74
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": -0.84,
+    "chg_5d_pct": -2.85
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": -0.92,
+    "chg_5d_pct": -6.74
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": -1.2,
+    "chg_5d_pct": -4.6
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": -1.52,
+    "chg_5d_pct": -5.07
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": -1.85,
+    "chg_5d_pct": -2.57
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": -1.92,
+    "chg_5d_pct": -0.96
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 140,
+   "decliners": 358,
+   "median_chg_pct": -0.79,
+   "top_gainers": [
+    {
+     "ticker": "SKYD",
+     "name": "Skydance",
+     "chg_pct": 9.63
+    },
+    {
+     "ticker": "DDOG",
+     "name": "Datadog",
+     "chg_pct": 6.44
+    },
+    {
+     "ticker": "PCG",
+     "name": "PG&E Corporation",
+     "chg_pct": 6.18
+    },
+    {
+     "ticker": "INCY",
+     "name": "Incyte",
+     "chg_pct": 5.9
+    },
+    {
+     "ticker": "PFG",
+     "name": "Principal Financial Group",
+     "chg_pct": 5.0
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "TTWO",
+     "name": "Take-Two Interactive",
+     "chg_pct": -9.4
+    },
+    {
+     "ticker": "BMY",
+     "name": "Bristol Myers Squibb",
+     "chg_pct": -8.4
+    },
+    {
+     "ticker": "EXPE",
+     "name": "Expedia Group",
+     "chg_pct": -6.02
+    },
+    {
+     "ticker": "CMG",
+     "name": "Chipotle Mexican Grill",
+     "chg_pct": -5.8
+    },
+    {
+     "ticker": "BA",
+     "name": "Boeing",
+     "chg_pct": -5.44
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 3대 지수 1% 안팎 동반 하락, VIX 24.61로 상승",
+  "summary": "S&P 500은 -1.15%, Nasdaq은 -1.18%, Dow Jones는 -1.01%로 마감했다. VIX는 5.85% 오른 24.61을 기록했고, 금·은·구리와 비트코인도 약세를 보였다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 6984.58(-1.15%), Nasdaq은 23308.75(-1.18%), Dow Jones는 48499.55(-1.01%)로 마감했다. VIX는 24.61로 5.85% 상승했다. 미국 10년물 금리는 4.86으로 -0.49% 변동했다. 하락의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "11개 섹터 ETF 중 XLU(유틸리티·원전) +0.81%, XLY(경기소비재) +0.14%만 상승했다. XLC(커뮤니케이션) -1.92%, XLK(기술·반도체) -1.85%, XLB(소재·화학) -1.52%, XLF(금융) -1.20% 순으로 약세가 컸다. 5일 기준으로는 XLE(에너지) -6.74%, XLB -5.07%, XLF -4.60%, XLU -4.55%가 낙폭이 컸다. XLU는 하루 상승에도 5일 수익률은 마이너스다."
+   },
+   {
+    "title": "시장 폭·개별 종목",
+    "body": "S&P 500 종목 중 상승은 140개, 하락은 358개였고 중앙값 등락률은 -0.79%였다. 상승 상위는 Skydance +9.63%, Datadog +6.44%, PG&E +6.18%, Incyte +5.90%, Principal Financial +5.00%였다. 하락 상위는 Take-Two -9.40%, Bristol Myers Squibb -8.40%, Expedia -6.02%, Chipotle -5.80%, Boeing -5.44%였다. 개별 종목 등락의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "체크포인트: 원자재·가상자산·환율·한국 관련",
+    "body": "금은 -1.63%, 은은 -3.02%, 구리는 -1.58%였고 WTI는 77.51로 0.40% 올랐다. 비트코인은 -2.35%, 이더리움은 -2.86%였다. 한국 관련 EWY는 -2.05%, DRAM은 -2.38%였다. USD/KRW는 1324.32(-0.12%), JPY/KRW는 8.16(-0.50%)이었다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2655,
+    "out": 952,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-15 06:50"
+ }
+}
