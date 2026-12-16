@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261216",
+  "indicators": {
+   "S&P 500": {
+    "price": 6974.08,
+    "chg_pct": 1.17
+   },
+   "Nasdaq": {
+    "price": 23448.5,
+    "chg_pct": 1.48
+   },
+   "Dow Jones": {
+    "price": 47916.42,
+    "chg_pct": 0.43
+   },
+   "EWY": {
+    "price": 123.53,
+    "chg_pct": 3.53
+   },
+   "DRAM": {
+    "price": 41.4,
+    "chg_pct": 7.53
+   },
+   "VIX": {
+    "price": 23.77,
+    "chg_pct": -6.42
+   },
+   "US 10Y": {
+    "price": 4.89,
+    "chg_pct": 1.16
+   },
+   "Gold": {
+    "price": 3678.0,
+    "chg_pct": -1.61
+   },
+   "Silver": {
+    "price": 42.56,
+    "chg_pct": -0.88
+   },
+   "Copper": {
+    "price": 5.34,
+    "chg_pct": 1.78
+   },
+   "WTI": {
+    "price": 78.71,
+    "chg_pct": 3.46
+   },
+   "Bitcoin": {
+    "price": 43943.79,
+    "chg_pct": -0.66
+   },
+   "Ethereum": {
+    "price": 1348.2,
+    "chg_pct": -2.27
+   },
+   "USD/KRW": {
+    "price": 1355.37,
+    "chg_pct": 2.43
+   },
+   "JPY/KRW": {
+    "price": 8.34,
+    "chg_pct": 1.9
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 2.99,
+    "chg_5d_pct": -2.69
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 0.73,
+    "chg_5d_pct": -2.28
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": 0.68,
+    "chg_5d_pct": -5.39
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 0.58,
+    "chg_5d_pct": -5.02
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 0.57,
+    "chg_5d_pct": -1.0
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 0.4,
+    "chg_5d_pct": -8.96
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": 0.26,
+    "chg_5d_pct": -4.06
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 0.17,
+    "chg_5d_pct": -4.03
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": -0.13,
+    "chg_5d_pct": -7.42
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": -0.2,
+    "chg_5d_pct": -4.02
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": -0.29,
+    "chg_5d_pct": -2.9
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 301,
+   "decliners": 198,
+   "median_chg_pct": 0.41,
+   "top_gainers": [
+    {
+     "ticker": "JBL",
+     "name": "Jabil",
+     "chg_pct": 20.99
+    },
+    {
+     "ticker": "CIEN",
+     "name": "Ciena",
+     "chg_pct": 13.68
+    },
+    {
+     "ticker": "P",
+     "name": "Everpure",
+     "chg_pct": 11.88
+    },
+    {
+     "ticker": "SNDK",
+     "name": "Sandisk",
+     "chg_pct": 11.87
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology",
+     "chg_pct": 11.14
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands",
+     "chg_pct": -6.09
+    },
+    {
+     "ticker": "CMG",
+     "name": "Chipotle Mexican Grill",
+     "chg_pct": -4.42
+    },
+    {
+     "ticker": "COIN",
+     "name": "Coinbase",
+     "chg_pct": -4.13
+    },
+    {
+     "ticker": "PFE",
+     "name": "Pfizer",
+     "chg_pct": -4.1
+    },
+    {
+     "ticker": "HSY",
+     "name": "Hershey Company (The)",
+     "chg_pct": -3.54
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 기술주 주도 반등, VIX 하락·WTI와 구리 상승",
+  "summary": "S&P 500은 1.17%, Nasdaq은 1.48%, Dow Jones는 0.43% 오르며 기술주 중심으로 상승했다. VIX는 23.77로 6.42% 하락했고, 금과 암호화폐는 약세를 보였다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 6974.08(+1.17%), Nasdaq은 23448.5(+1.48%), Dow Jones는 47916.42(+0.43%)로 마감했다. 기술주 비중이 높은 Nasdaq의 상승률이 가장 컸다. VIX는 23.77로 6.42% 하락했다. US 10Y는 4.89로 1.16% 올랐다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "11개 섹터 ETF 중 8개가 상승했고 XLK(기술·반도체)가 +2.99%로 가장 강했다. 이어 XLC +0.73%, XLF +0.68%, XLI +0.58% 순이었다. XLY(-0.29%), XLP(-0.2%), XLB(-0.13%)는 하락했다. XLK의 5일 등락률은 -2.69%로 최근 5일 기준으로는 아직 마이너스다."
+   },
+   {
+    "title": "시장 폭·개별 종목",
+    "body": "S&P 500 구성 종목 500개 중 301개가 올랐고 198개가 내렸으며, 중앙값 등락률은 +0.41%였다. 상승 상위는 Jabil +20.99%, Ciena +13.68%, Everpure +11.88%, Sandisk +11.87%, Seagate Technology +11.14%였다. 하락 상위는 Las Vegas Sands -6.09%, Chipotle -4.42%, Coinbase -4.13%, Pfizer -4.1%, Hershey -3.54%였다. 개별 종목 움직임의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "체크포인트: 원자재·환율·한국 관련",
+    "body": "WTI는 78.71로 3.46% 올랐고 구리는 5.34로 1.78% 상승했다. 금은 3678.0(-1.61%), 은은 42.56(-0.88%)으로 하락했다. Bitcoin은 -0.66%, Ethereum은 -2.27%였다. EWY는 +3.53%, DRAM은 +7.53%, USD/KRW는 1355.37로 2.43% 올랐으며, 이들 움직임의 원인은 데이터상 확인되지 않는다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2645,
+    "out": 928,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-17 06:50"
+ }
+}
