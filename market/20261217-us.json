@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261217",
+  "indicators": {
+   "S&P 500": {
+    "price": 7196.6,
+    "chg_pct": 3.19
+   },
+   "Nasdaq": {
+    "price": 24420.18,
+    "chg_pct": 4.14
+   },
+   "Dow Jones": {
+    "price": 48973.79,
+    "chg_pct": 2.21
+   },
+   "EWY": {
+    "price": 128.78,
+    "chg_pct": 4.25
+   },
+   "DRAM": {
+    "price": 44.4,
+    "chg_pct": 7.25
+   },
+   "VIX": {
+    "price": 20.38,
+    "chg_pct": -14.26
+   },
+   "US 10Y": {
+    "price": 4.97,
+    "chg_pct": 1.55
+   },
+   "Gold": {
+    "price": 3713.8,
+    "chg_pct": 2.06
+   },
+   "Silver": {
+    "price": 43.58,
+    "chg_pct": 5.31
+   },
+   "Copper": {
+    "price": 5.49,
+    "chg_pct": 5.03
+   },
+   "WTI": {
+    "price": 80.58,
+    "chg_pct": 2.86
+   },
+   "Bitcoin": {
+    "price": 45951.67,
+    "chg_pct": 4.46
+   },
+   "Ethereum": {
+    "price": 1491.21,
+    "chg_pct": 9.74
+   },
+   "USD/KRW": {
+    "price": 1339.88,
+    "chg_pct": -0.08
+   },
+   "JPY/KRW": {
+    "price": 8.27,
+    "chg_pct": -0.17
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 5.71,
+    "chg_5d_pct": 7.32
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 2.62,
+    "chg_5d_pct": -5.02
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 2.2,
+    "chg_5d_pct": 0.73
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 2.13,
+    "chg_5d_pct": 1.45
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": 2.03,
+    "chg_5d_pct": -0.77
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 1.81,
+    "chg_5d_pct": -0.37
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": 1.79,
+    "chg_5d_pct": 0.87
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": 1.11,
+    "chg_5d_pct": -2.57
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 1.03,
+    "chg_5d_pct": 1.94
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": 0.83,
+    "chg_5d_pct": -1.02
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": 0.34,
+    "chg_5d_pct": -2.1
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 412,
+   "decliners": 87,
+   "median_chg_pct": 1.36,
+   "top_gainers": [
+    {
+     "ticker": "HOOD",
+     "name": "Robinhood Markets",
+     "chg_pct": 12.12
+    },
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "chg_pct": 11.75
+    },
+    {
+     "ticker": "AMD",
+     "name": "Advanced Micro Devices",
+     "chg_pct": 11.6
+    },
+    {
+     "ticker": "MPWR",
+     "name": "Monolithic Power Systems",
+     "chg_pct": 11.38
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology",
+     "chg_pct": 11.14
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "LEN",
+     "name": "Lennar",
+     "chg_pct": -5.49
+    },
+    {
+     "ticker": "TKO",
+     "name": "TKO Group Holdings",
+     "chg_pct": -4.86
+    },
+    {
+     "ticker": "FICO",
+     "name": "Fair Isaac",
+     "chg_pct": -3.78
+    },
+    {
+     "ticker": "ACN",
+     "name": "Accenture",
+     "chg_pct": -3.13
+    },
+    {
+     "ticker": "GDDY",
+     "name": "GoDaddy",
+     "chg_pct": -2.74
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 3대 지수 동반 급등, 나스닥 4.14% 상승하고 VIX 20.38로 하락",
+  "summary": "S&P 500이 3.19%, 나스닥이 4.14%, 다우가 2.21% 오르며 주요 지수가 일제히 강세를 보였다. 기술·반도체 섹터가 상승을 주도했고 VIX는 14.26% 내렸다. 상승 원인은 입력 데이터로 설명되지 않는다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7196.6(+3.19%), 나스닥은 24420.18(+4.14%), 다우는 48973.79(+2.21%)로 마감했다. 나스닥의 상승률이 가장 컸다. VIX는 20.38로 14.26% 하락했다. 이날 급등의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "11개 섹터 ETF가 모두 상승했으며 기술·반도체(XLK)가 5.71%로 가장 크게 올랐다. 에너지(XLE) 2.62%, 산업재·방산(XLI) 2.2%, 커뮤니케이션(XLC) 2.13%, 금융(XLF) 2.03%가 뒤를 이었다. 필수소비재(XLP)는 0.34%, 헬스케어(XLV)는 0.83% 상승에 그쳤다. 5일 기준으로는 XLK가 7.32% 올랐고 XLE는 -5.02%, XLB는 -2.57%였다."
+   },
+   {
+    "title": "시장 폭·개별 종목",
+    "body": "S&P 500 구성 종목 500개 중 412개가 상승하고 87개가 하락했으며, 중앙값 등락률은 1.36%였다. 상승률 상위에는 Robinhood(+12.12%), Nvidia(+11.75%), AMD(+11.6%), Monolithic Power Systems(+11.38%), Seagate(+11.14%)가 올랐다. 하락 상위는 Lennar(-5.49%), TKO Group(-4.86%), Fair Isaac(-3.78%), Accenture(-3.13%), GoDaddy(-2.74%)였다. 반도체 관련 종목이 상승 상위에 다수 포함됐다."
+   },
+   {
+    "title": "체크포인트: 금리·원자재·기타 자산",
+    "body": "미국 10년물 금리는 4.97로 1.55% 올랐다. 금(+2.06%), 은(+5.31%), 구리(+5.03%), WTI(+2.86%)가 모두 상승했다. 비트코인은 4.46%, 이더리움은 9.74% 올랐고 반도체 ETF인 DRAM은 7.25%, EWY는 4.25% 상승했다. USD/KRW는 1339.88로 0.08% 내렸다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2655,
+    "out": 1009,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-18 06:50"
+ }
+}
