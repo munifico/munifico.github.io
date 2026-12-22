@@ -1,0 +1,234 @@
+{
+ "inputs": {
+  "market_date": "20261222",
+  "indicators": {
+   "S&P 500": {
+    "price": 7318.07,
+    "chg_pct": -0.42
+   },
+   "Nasdaq": {
+    "price": 24745.98,
+    "chg_pct": -1.08
+   },
+   "Dow Jones": {
+    "price": 49781.23,
+    "chg_pct": -0.04
+   },
+   "EWY": {
+    "price": 124.61,
+    "chg_pct": -2.2
+   },
+   "DRAM": {
+    "price": 40.25,
+    "chg_pct": -4.3
+   },
+   "VIX": {
+    "price": 17.35,
+    "chg_pct": 2.06
+   },
+   "US 10Y": {
+    "price": 5.01,
+    "chg_pct": 0.02
+   },
+   "Gold": {
+    "price": 3613.2,
+    "chg_pct": -0.62
+   },
+   "Silver": {
+    "price": 41.65,
+    "chg_pct": -0.66
+   },
+   "Copper": {
+    "price": 5.48,
+    "chg_pct": 1.15
+   },
+   "WTI": {
+    "price": 84.49,
+    "chg_pct": 3.11
+   },
+   "Bitcoin": {
+    "price": 47668.12,
+    "chg_pct": 5.97
+   },
+   "Ethereum": {
+    "price": 1539.11,
+    "chg_pct": 3.6
+   },
+   "USD/KRW": {
+    "price": 1336.9,
+    "chg_pct": -0.41
+   },
+   "JPY/KRW": {
+    "price": 8.25,
+    "chg_pct": -0.71
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 1.49,
+    "chg_5d_pct": 7.88
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 0.87,
+    "chg_5d_pct": 7.61
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": 0.8,
+    "chg_5d_pct": 0.07
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 0.68,
+    "chg_5d_pct": 1.68
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 0.58,
+    "chg_5d_pct": 2.86
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": 0.55,
+    "chg_5d_pct": 4.62
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": 0.46,
+    "chg_5d_pct": 3.89
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": 0.27,
+    "chg_5d_pct": 1.51
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": 0.08,
+    "chg_5d_pct": 1.85
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": -0.19,
+    "chg_5d_pct": 4.55
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": -2.28,
+    "chg_5d_pct": 8.38
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 307,
+   "decliners": 190,
+   "median_chg_pct": 0.35,
+   "top_gainers": [
+    {
+     "ticker": "EXE",
+     "name": "Expand Energy",
+     "chg_pct": 4.96
+    },
+    {
+     "ticker": "EQT",
+     "name": "EQT Corporation",
+     "chg_pct": 4.42
+    },
+    {
+     "ticker": "GILD",
+     "name": "Gilead Sciences",
+     "chg_pct": 3.76
+    },
+    {
+     "ticker": "GDDY",
+     "name": "GoDaddy",
+     "chg_pct": 3.64
+    },
+    {
+     "ticker": "OXY",
+     "name": "Occidental Petroleum",
+     "chg_pct": 2.73
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "CDNS",
+     "name": "Cadence Design Systems",
+     "chg_pct": -13.86
+    },
+    {
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "chg_pct": -12.62
+    },
+    {
+     "ticker": "SNPS",
+     "name": "Synopsys",
+     "chg_pct": -10.68
+    },
+    {
+     "ticker": "TER",
+     "name": "Teradyne",
+     "chg_pct": -8.35
+    },
+    {
+     "ticker": "LITE",
+     "name": "Lumentum",
+     "chg_pct": -8.12
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "기술주 급락에 나스닥 -1.08%, 에너지·방어 섹터는 강세",
+  "summary": "S&P 500은 -0.42%, 나스닥은 -1.08%, 다우는 -0.04%로 마감했고 VIX는 17.35로 2.06% 올랐다. 기술·반도체 섹터가 약세를 주도했고 에너지와 필수소비재 등은 올랐다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7318.07(-0.42%), 나스닥은 24745.98(-1.08%), 다우존스는 49781.23(-0.04%)로 마감했다. 기술주 비중이 큰 나스닥의 낙폭이 가장 컸다. VIX는 17.35로 2.06% 상승했고, 미 10년물 금리는 5.01로 0.02% 변동했다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "11개 섹터 ETF 중 기술·반도체(XLK)가 -2.28%로 가장 크게 하락했고 산업재·방산(XLI)도 -0.19%로 내렸다. 에너지(XLE)는 +1.49%, 커뮤니케이션(XLC)은 +0.87%, 필수소비재(XLP)는 +0.8%로 상승했다. 다만 XLK는 5일 기준으로 +8.38%로 11개 섹터 중 가장 높아, 최근 상승 폭이 컸던 섹터에서 하루 조정이 나타났다."
+   },
+   {
+    "title": "시장 폭·종목",
+    "body": "S&P 500 구성 종목 중 상승 307개, 하락 190개였고 중앙값 등락률은 +0.35%였다. 지수는 내렸지만 개별 종목 다수는 올랐다. 상승 상위는 Expand Energy(+4.96%), EQT(+4.42%), Gilead Sciences(+3.76%)였고, 하락 상위는 Cadence Design Systems(-13.86%), Coherent(-12.62%), Synopsys(-10.68%)였다. 하락 상위 종목의 구체적 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "원자재·가상자산·환율·한국 관련",
+    "body": "WTI는 84.49로 3.11% 올라 에너지 섹터 강세와 같은 방향이었다. 구리는 +1.15%, 금은 -0.62%, 은은 -0.66%였다. 비트코인은 +5.97%, 이더리움은 +3.6%였다. EWY는 -2.2%, DRAM은 -4.3%였고 USD/KRW는 1336.9로 0.41% 내렸다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2652,
+    "out": 933,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-23 06:50"
+ }
+}
