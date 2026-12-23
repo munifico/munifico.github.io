@@ -100,17 +100,6 @@ tr.child td{font-size:12px}
 [data-theme="dark"] .tchip{background:#2a3344;color:#aac}
 .src-tag{font-size:12px;white-space:nowrap}
 
-.hubnav{position:sticky;top:0;z-index:150;display:flex;gap:6px;overflow-x:auto;
- padding:8px 12px;background:var(--card,#fff);border-bottom:1px solid var(--line,#e5e7eb);
- -webkit-overflow-scrolling:touch;scrollbar-width:none}
-.hubnav::-webkit-scrollbar{display:none}
-.hubnav-item{flex:0 0 auto;padding:7px 13px;border-radius:9999px;font-size:13px;font-weight:600;
- color:var(--muted,#6b7280);text-decoration:none;border:1px solid var(--line,#e5e7eb);white-space:nowrap;
- transition:background .15s,color .15s}
-.hubnav-item:hover{color:var(--fg,#1a1d23)}
-.hubnav-item.active{background:var(--accent,#7c3aed);color:#fff;border-color:var(--accent,#7c3aed)}
-.hubnav-item.active:hover{color:#fff}
-
 </style>
 </head>
 <body>
@@ -244,9 +233,9 @@ tr.child td{font-size:12px}
   <p class="muted"><b>🎯 추천만 보기</b> : 각 행이 <b>자기 발생일 장세에서 검증·채택된 신호일 때만</b> 표시 — 약세장 행엔 약세장 추천만, 강세장 행엔 강세장 추천만. 장세·신호 필터와 조합 가능.</p>
   <p class="muted"><b>🔴🟡🟢 장세 버튼</b> : 그 장세에 발생한 신호 중 해당 장세 추천 세트만 고정해서 표시 (예: 🔴 = 약세장 발생분 ∩ 약세장 추천). 오늘 장세와 일치하는 버튼엔 <b>현재</b> 칩이 붙습니다. 버튼 재클릭 또는 신호/장세 필터 수동 조작 시 해제.</p>
   <ul>
-   <li><b>🔴 약세장 세트</b> : 엔벨로프 하단터치(손익비 2.75·최강) · 강세주 얕은눌림 V1 · 엔벨+스토캐스틱GC 등 — 과매도 되돌림 계열</li>
-   <li><b>🟡 횡보장 세트</b> : 박스권 OBV+스토캐스틱 · 전고점 돌파</li>
-   <li><b>🟢 강세장 세트</b> : 미너비니 M2(손익비 1.55·고점−10% 청산) · 개미털기 · 돌파 재테스트 — 돌파·모멘텀 계열</li>
+   <li><b>🔴 약세장 세트</b> : 엔벨로프 하단터치(투매일에만 확인됨·손익비 3.53) · 강세주 얕은눌림 V1 · 엔벨+스토캐스틱GC 등 — 과매도 되돌림 계열</li>
+   <li><b>🟡 횡보장 세트</b> : 없음 — 재검증을 통과한 신호 없음(2026-12-23)</li>
+   <li><b>🟢 강세장 세트</b> : 돌파 재테스트 · BULL 모멘텀 · 주봉 MACD GC — 모두 관찰 단계</li>
    <li><b>⭐ 전천후</b> : 목표가상향+수급BUY 진입후보(D+20 손익비 2.40) — 장세 무관, 항상 통과</li>
   </ul>
   <p class="muted">⚠ 매수 추천 아님 — 과거 백테 우위 조합을 빠르게 검색하는 렌즈입니다. 최종 판단은 사용자.</p>
@@ -329,16 +318,16 @@ const COLS=[
 let DATA=[],view=[],sortK="date",sortDir=-1,page=0,HAS_EXT=false;const PER=100;let GROUPS={},EXPANDED={};
 // 🎯 장세별 추천 — 각 행의 발생일 장세에 맞는 검증·채택 신호 세트 (R&D 결론 하드코딩·조정은 이 맵만)
 const RECO_TYPES={
- "BEAR":["ENVELOPE_LOWER_TOUCH","MTT_PULLBACK_BEAR","ENV_STOCH_GC","ENVELOPE_BREAK_BEAR_REVERSION","BEAR_SURGE_FOLLOW"],
- "RANGE":["RANGE_OBV_STOCH","HORIZ_BREAKOUT"],
- "BULL":["MTT_BREAKOUT","ANT_SHAKEOUT","BREAKOUT_RETEST","BULL_MOMENTUM","WEEKLY_MACD_GC"]};
+ "BEAR":["ENVELOPE_LOWER_TOUCH","MTT_PULLBACK_BEAR","ENV_STOCH_GC","ENVELOPE_BREAK_BEAR_REVERSION"],
+ "RANGE":[],
+ "BULL":["BREAKOUT_RETEST","BULL_MOMENTUM","WEEKLY_MACD_GC"]};
 const RECO_ALL=["TU_SUPPLY_BUY"]; // + r.combo(⭐수급BUY→TU) — 장세 무관 전천후
 const RECO_HINT="🎯=각 행의 장세에 맞는 추천 자동 매칭 · 장세 버튼=그 장세 발생분+추천 세트 고정 (재클릭 해제)";
 const RECO_NOTES={
  "AUTO":"장세 자동 매칭 중 — 각 행의 발생일 장세에 맞는 검증 추천만 표시 (장세·신호 필터와 조합 가능)",
- "BEAR":"약세장 검증 알파: 엔벨 하단터치(PF 2.75·채택) · 강세주 얕은눌림 V1 · 엔벨+스토캐스틱GC · 엔벨 하단반등 · 급등추종 — 약세장은 과매도 되돌림이 본체",
- "RANGE":"횡보장: 박스권 OBV+스토캐스틱(채택) · 전고점 돌파(외인지분율 증가 동반 시 강알파)",
- "BULL":"강세장: 미너비니 M2(PF 1.55·고점−10% 트레일링 청산) · 개미털기 · 돌파 재테스트 · BULL 모멘텀/주봉 MACD GC(관찰) — 강세장은 돌파·모멘텀이 본체",
+ "BEAR":"약세장: 엔벨 하단터치(투매일만 PF 3.53·그 외 하루 1표 0.83) · 강세주 얕은눌림 V1 · 엔벨+스토캐스틱GC · 엔벨 하단반등 — 약세장은 과매도 되돌림이 본체",
+ "RANGE":"횡보장: 재검증을 통과한 신호 없음(2026-12-23) — 박스권 OBV+스토캐스틱 · 전고점 돌파 제외",
+ "BULL":"강세장: 돌파 재테스트 · BULL 모멘텀/주봉 MACD GC(모두 관찰) — 미너비니 M2 는 재검증 실패로 제외(2026-12-23)",
  "ALL":"전천후 진입후보: 목표가상향 ⭐(수급BUY 0~5일 선행) 조합 — D+20 PF 2.40·장세 무관"};
 let RECOSEL="";
 function syncReco(){
