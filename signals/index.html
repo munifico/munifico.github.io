@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>신호 성과</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#151515,#ededea);--dim:light-dark(#62625e,#a3a39c);--line:light-dark(#dcdcd6,#33332f);--up:light-dark(#d1161f,#ff6f68);--dn:light-dark(#1553c7,#79a8ff);--mark:light-dark(#ffe14a,#f2cf2e);--idle:light-dark(#c9c9c2,#55554f);--card:var(--bg);--fg:var(--ink);--muted:var(--dim)}
+body .hubnav{position:static;font-family:inherit}body .hn-g a span{display:none}body .hubnav .hn-g a{font-size:15px;font-weight:500;box-shadow:none}body .hubnav .hn-g a[aria-current],body .hubnav .hn-p a[aria-current]{color:var(--ink);font-weight:700;box-shadow:inset 0 -4px 0 var(--mark)}body .hubnav .hn-p a{border:0;border-radius:0;background:none;padding:0 2px;margin-right:10px;font-weight:500}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans KR","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip;word-break:keep-all}
+main{max-width:1080px;margin:auto}main{padding:20px 16px 40px}
+h1{font-size:clamp(30px,8vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.03em;margin:0 0 8px;text-wrap:balance}
+p{margin:0}.dim{color:var(--dim);font-size:14px}.up{color:var(--up)}.dn{color:var(--dn)}
+button,select,input{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0}button,select{cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);margin-inline:-16px;padding:6px 16px 0;border-bottom:1px solid var(--ink)}
+.find{display:flex;gap:12px;align-items:center}.find input{flex:1;height:44px;border-bottom:1px solid var(--line)}.find input::placeholder{color:var(--dim)}.find select{height:44px;max-width:45%;background:var(--bg)}
+.scroll{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.scroll::-webkit-scrollbar{display:none}
+.scroll button{flex:none;height:44px;font-size:15px}.scroll u{text-decoration:none;padding:2px 5px;margin-inline:-5px}
+[aria-pressed=true] u{background:var(--mark);color:#151515;font-weight:700}[aria-pressed=true] u small{color:inherit}.scroll small{font-size:13px}
+.cnt{display:flex;justify-content:space-between;padding:12px 0 4px}.cnt button{text-decoration:underline;text-underline-offset:3px;min-height:32px}
+.none{padding:36px 0}.foot button{color:inherit;text-decoration:underline;text-underline-offset:3px;min-height:44px}.foot{margin-top:28px}.foot p{margin-bottom:8px;max-width:44em}
+.sw{display:flex;gap:22px;margin-bottom:14px}.sw button{font-size:18px;height:44px}.sw u{text-decoration:none;padding:3px 8px;margin-left:-8px}
+.sel{display:flex;gap:16px;border-bottom:1px solid var(--line)}.sel select{height:44px;background:var(--bg);flex:1}
+h2{font-size:22px;line-height:1.25;margin:34px 0 4px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) 24% 60px;gap:0 10px;align-items:center;width:100%;text-align:left;padding:9px 0;border-bottom:1px solid var(--line)}
+.g strong{display:block;font-weight:500;font-size:16px;line-height:1.3}.g .dim{font-size:13px;display:block}.g>b{text-align:right;font-size:17px}
+.g>i{position:relative;height:20px;background:linear-gradient(var(--ink),var(--ink)) 50% 0/1px 100% no-repeat}.g>i s{position:absolute;top:3px;bottom:3px}.g s.up{background:var(--up);left:50%}.g s.dn{background:var(--dn);right:50%}
+.g[aria-pressed=true]{background:var(--mark);color:#151515}.g[aria-pressed=true] .dim{color:#151515}.g[aria-pressed=true]>i{background-image:linear-gradient(#151515,#151515)}
+.g.few>i s{opacity:.4}
+.r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:9px 0;border-bottom:1px solid var(--line)}.r a{color:inherit;font-weight:500;font-size:16px;text-decoration:none}.r a:hover{text-decoration:underline}
+.r .dim{font-size:13px;display:block}.r>div:last-child{text-align:right}.r b{font-size:17px}.r em{font-style:normal;background:var(--mark);color:#151515;font-size:13px;padding:0 4px;margin-left:5px}
+#more{width:100%;height:48px;border:1px solid var(--ink);margin-top:14px}
+@media(min-width:760px){.g{grid-template-columns:minmax(0,1fr) 46% 80px}#ls{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}}
+</style><style></style>
+</head><body>
+<nav class="hubnav"><style>
+.hubnav{position:sticky;top:0;z-index:150;display:flex;align-items:center;gap:0;overflow:visible;padding:0;margin:0;
+ background:var(--card,#fff);border-bottom:1px solid var(--line,#e5e7eb);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif}
+.hubnav a{text-decoration:none;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+.hn-g{display:flex;flex:0 0 auto;gap:2px;padding:0 10px;border-right:1px solid var(--line,#e5e7eb)}
+.hn-g a{display:flex;align-items:center;gap:5px;height:44px;padding:0 9px;font-size:13px;font-weight:700;color:var(--muted,#6b7280);white-space:nowrap}
+.hn-p{display:flex;flex:1 1 auto;min-width:0;gap:6px;padding:6px 12px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hn-p::-webkit-scrollbar{display:none}
+.hn-p a{flex:0 0 auto;display:flex;align-items:center;height:32px;padding:0 13px;border-radius:16px;font-size:13px;font-weight:600;color:var(--muted,#6b7280);border:1px solid var(--line,#e5e7eb);white-space:nowrap}
+.hn-g a:hover,.hn-p a:hover{color:var(--fg,#1a1d23)}
+.hn-g a[aria-current]{color:var(--fg,#1a1d23);box-shadow:inset 0 -3px 0 #7c3aed}
+.hn-p a[aria-current]{background:#7c3aed;color:#fff;border-color:#7c3aed}
+@media (max-width:720px){
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom)) !important}
+ .hn-g{position:fixed;left:0;right:0;bottom:0;z-index:151;gap:0;padding:0 0 env(safe-area-inset-bottom);border-right:0;border-top:1px solid var(--line,#e5e7eb);background:var(--card,#fff)}
+ .hn-g a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:2px;height:56px;padding:0;font-size:11px}
+ .hn-g a span{font-size:19px;line-height:1}
+ .hn-g a[aria-current]{box-shadow:inset 0 3px 0 #7c3aed}
+ .hn-p{padding:5px 10px}
+ .hn-p a{height:36px;border-radius:18px;font-size:14px}
+}
+</style><div class="hn-g"><a href="../hub/"><span>🏠</span>오늘</a><a href="../board/"><span>🎯</span>종목</a><a href="../flow2/"><span>🐋</span>수급</a><a href="../band/"><span>🗺️</span>시장</a><a href="../signals/" aria-current="page"><span>📒</span>성과</a></div><div class="hn-p"><a href="../signals/" aria-current="page">신호 성과</a><a href="../signal_dashboard/">신호 한국</a><a href="../us_dashboard/">신호 미국</a><a href="../ledger/">가설장부</a><a href="../study/">인사이트</a></div></nav>
+<main>
+<div class="sw" id="mk"><button data-m="kr"><u>한국</u></button><button data-m="us"><u>미국</u></button></div>
+<h1 id="h">신호 성과를 불러오는 중</h1><p class="dim" id="sub">잠시만 기다려 주세요.</p>
+<div class="bar" style="margin-top:18px"><div class="scroll" id="rg"></div>
+<div class="sel"><select id="pd" aria-label="기간"><option value="0">전체 기간</option><option value="60">최근 60신호일</option><option value="20">최근 20신호일</option></select><select id="gb" aria-label="묶는 기준"></select></div></div>
+<div class="cnt dim"><span id="gc"></span><button id="rs" hidden>조건 지우기</button></div>
+<div id="gl"></div>
+<h2 id="lh">최근 신호</h2>
+<div class="find"><input id="q" type="search" placeholder="종목 이름이나 코드" aria-label="종목 검색" autocomplete="off"><select id="so" aria-label="정렬"><option value="new">최근 순</option><option value="hi">많이 오른 순</option><option value="lo">많이 내린 순</option></select></div>
+<div class="cnt dim"><span id="lc"></span></div><div id="ls"></div><button id="more" hidden>더 보기</button>
+<div class="dim foot"><p><b>숫자 읽는 법</b> 신호가 나온 날 종가에 사서 5거래일 뒤 종가에 판 것으로 계산하고, 왕복 비용 0.4%를 뺐습니다. 손익비는 번 돈을 잃은 돈으로 나눈 값이라 1보다 커야 이익입니다.</p><p>시장 전체가 오르거나 내린 영향이 그대로 들어 있습니다. 신호의 실력은 추적 현황의 "비슷한 종목 대비"로 보세요. 신호일이 적은 항목은 며칠의 운으로 크게 달라집니다.</p><p id="hd"></p><p>과거 기록이며 매수 추천이 아닙니다.</p><button id="tg">밝기 바꾸기</button></div>
+</main>
+<script>{
+const $=i=>document.getElementById(i),E=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),cs=v=>v>0?'up':v<0?'dn':'',C=.4;
+const n1=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1)+'%',nf=v=>v.toLocaleString('ko');
+const REG={BULL:'강세장',RANGE:'횡보장',BEAR:'약세장'},F=['date','code','name','type','reg','grp','brk','combo','d5','max','hit','dext','note'];
+let M='kr',S={},reg='',key=null,lim=40;const cache={};
+const nm=t=>S.sig[t]||t;
+const load=async m=>{if(!cache[m]){const r=await fetch(m+'.json?_='+Date.now());if(!r.ok)throw 0;const j=await r.json(),d=j.dict;
+ j.R=j.rows.map(a=>{const o={};F.forEach((f,i)=>o[f]=a[i]);o.name=d.name[o.name];o.type=d.type[o.type];o.reg=d.reg[o.reg];o.grp=o.grp.map(i=>d.grp[i]);o.brk=d.brk[o.brk];o.note=d.note[o.note];return o});
+ j.days=[...new Set(j.R.map(r=>r.date))].sort().reverse();cache[m]=j}return cache[m]};
+const reco=r=>r.combo||(S.reco[r.reg]||[]).includes(r.type);
+const base=()=>{const p=+$('pd').value,lo=p?S.days[Math.min(p,S.days.length)-1]:'';return S.R.filter(r=>r.date>=lo&&(!reg||(reg=='reco'?reco(r):r.reg==reg)))};
+const keys=r=>({type:()=>[r.type],grp:()=>r.grp,brk:()=>r.brk?r.brk.split(', '):[]})[$('gb').value]();
+const stat=a=>{const v=a.filter(r=>r.d5!=null).map(r=>r.d5-C);let w=0,l=0,k=0;v.forEach(x=>{x>0?(w+=x,k++):l-=x});return{n:v.length,avg:v.length?(w-l)/v.length:0,win:v.length?k/v.length*100:0,pf:l?w/l:null,days:new Set(a.filter(r=>r.d5!=null).map(r=>r.date)).size}};
+const draw=()=>{const b=base(),G=new Map();b.forEach(r=>keys(r).forEach(k=>{G.has(k)?G.get(k).push(r):G.set(k,[r])}));
+ const gb=$('gb').value,L=[...G].map(([k,a])=>({k,...stat(a)})).filter(g=>g.n>=(gb=='type'?1:10)).sort((x,y)=>(y.n>=30)-(x.n>=30)||y.avg-x.avg),mx=Math.max(3,...L.filter(g=>g.n>=30).map(g=>Math.abs(g.avg)));
+ const big=L.filter(g=>g.n>=30),good=big.filter(g=>g.avg>0).length,what={type:'신호',grp:M=='kr'?'테마':'섹터',brk:'증권사'}[gb];
+ $('h').textContent=big.length?`${what} ${big.length}개 중 5일 뒤 평균이 이익인 것은 ${good}개`:'아직 30건이 넘게 쌓인 항목이 없습니다';
+ const t=stat(b);$('sub').textContent=`${nf(b.length)}건, 평균 ${n1(t.avg)}, 이익 비율 ${t.win.toFixed(0)}%, 손익비 ${t.pf==null?'–':t.pf.toFixed(2)}. ${S.generated} 갱신${S.now?', 지금은 '+REG[S.now]:''}.`;
+ const rg=[['','전체'],['BULL','강세장'],['RANGE','횡보장'],['BEAR','약세장']];if(M=='kr')rg.push(['reco','장세별 추천']);
+ $('rg').innerHTML=rg.map(x=>`<button data-r="${x[0]}" aria-pressed="${x[0]==reg}"><u>${x[1]}</u></button>`).join('');
+ const row=g=>`<button class="g${g.n<30?' few':''}" data-k="${E(g.k)}" aria-pressed="${g.k===key}"><span><strong>${E(gb=='type'?nm(g.k):g.k)}</strong><span class="dim">${nf(g.n)}건, ${g.days}일, 손익비 ${g.pf==null?'–':g.pf.toFixed(2)}</span></span><i><s class="${cs(g.avg)}" style="width:${Math.min(50,Math.abs(g.avg)/mx*50)}%"></s></i><b class="${g.k===key?'':cs(g.avg)}">${n1(g.avg)}</b></button>`;
+ const few=L.filter(g=>g.n<30),cap=gb=='type'?99:30,show=big.length>cap?[...big.slice(0,cap/2),...big.slice(-cap/2)]:big;
+ $('gl').innerHTML=show.map(row).join('')+(few.length&&(gb=='type'||!big.length)?`<p class="dim" style="padding:18px 0 4px">30건 미만이라 아직 판단하기 이른 ${what}</p>`+few.slice(0,30).map(row).join(''):'');
+ $('gc').textContent=big.length>cap?`위아래 ${cap/2}개씩 표시`:'누르면 아래에 종목이 나옵니다';$('rs').hidden=!(reg||key!=null||+$('pd').value||$('q').value);list()};
+const list=()=>{const q=$('q').value.trim().toLowerCase();let L=base().filter(r=>(key==null||keys(r).includes(key))&&(!q||r.name.toLowerCase().includes(q)||r.code.toLowerCase().includes(q)));
+ const so=$('so').value;if(so!='new')L=L.filter(r=>r.d5!=null).sort((a,b)=>so=='hi'?b.d5-a.d5:a.d5-b.d5);else L.sort((a,b)=>b.date<a.date?-1:b.date>a.date?1:0);
+ $('lh').textContent=key==null?'최근 신호':($('gb').value=='type'?nm(key):key);$('lc').textContent=nf(L.length)+'건';$('more').hidden=L.length<=lim;
+ $('ls').innerHTML=L.slice(0,lim).map(r=>{const u=M=='kr'?'https://stock.naver.com/domestic/stock/'+encodeURIComponent(r.code)+'/price':'https://finance.yahoo.com/quote/'+encodeURIComponent(r.code)+'/';
+ return`<div class="r"><div><a href="${u}" target="_blank" rel="noopener">${E(r.name)}</a>${r.combo?'<em>진입후보</em>':''}<span class="dim">${E(nm(r.type))}, ${REG[r.reg]||E(r.reg||'')}${r.note?', '+E(r.note):''}</span>${r.grp.length?`<span class="dim">${E(r.grp.slice(0,2).join(', '))}</span>`:''}</div><div>${r.d5==null?'<b class="dim">대기</b>':`<b class="${cs(r.d5-C)}">${n1(r.d5-C)}</b>`}<span class="dim">${r.date.slice(4,6)}.${r.date.slice(6)}${r.max!=null?' 최고 '+n1(r.max):r.hit?' 급등':''}</span>${r.dext!=null?`<span class="dim">20일 ${n1(r.dext-C)}</span>`:''}</div></div>`}).join('')||'<p class="none">조건에 맞는 신호가 없습니다.</p>'};
+const go=async m=>{M=m;reg='';key=null;lim=40;$('q').value='';document.querySelectorAll('#mk button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==m));
+ try{S=await load(m);if(M!=m)return;$('gb').innerHTML=(m=='kr'?[['type','신호별'],['grp','테마별'],['brk','증권사별']]:[['type','신호별'],['grp','섹터별']]).map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');
+ $('hd').textContent=`"급등"은 5거래일 안에 장중 최고가가 ${S.hit}% 이상 오른 경우입니다.`;$('hd').hidden=m=='kr';draw()}catch{$('h').textContent='자료를 불러오지 못했습니다';$('sub').textContent='페이지를 새로 고쳐 주세요.'}};
+$('mk').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.m!=M){history.replaceState(null,'','#'+b.dataset.m);go(b.dataset.m)}};
+$('rg').onclick=e=>{const b=e.target.closest('button');if(b){reg=b.dataset.r;key=null;lim=40;draw()}};
+$('gl').onclick=e=>{const b=e.target.closest('button');if(!b)return;key=key===b.dataset.k?null:b.dataset.k;lim=40;draw();if(key!=null)$('lh').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})};
+$('pd').onchange=$('gb').onchange=()=>{key=null;lim=40;draw()};$('q').oninput=$('so').onchange=()=>{lim=40;draw()};$('more').onclick=()=>{lim+=60;list()};
+$('rs').onclick=()=>{reg='';key=null;$('pd').value='0';$('q').value='';lim=40;draw()};
+const R=document.documentElement;try{const t=localStorage.getItem('hub_theme');if(t)R.dataset.theme=t}catch{}
+$('tg').onclick=()=>{const d=R.dataset.theme?R.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;R.dataset.theme=d?'light':'dark';try{localStorage.setItem('hub_theme',R.dataset.theme)}catch{}};
+go(location.hash=='#us'?'us':'kr');
+}</script></body></html>
