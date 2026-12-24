@@ -1,0 +1,226 @@
+{
+ "inputs": {
+  "market_date": "20261223",
+  "indicators": {
+   "S&P 500": {
+    "price": 7378.44,
+    "chg_pct": 0.82
+   },
+   "Nasdaq": {
+    "price": 25028.96,
+    "chg_pct": 1.14
+   },
+   "Dow Jones": {
+    "price": 50106.46,
+    "chg_pct": 0.65
+   },
+   "VIX": {
+    "price": 15.68,
+    "chg_pct": -9.63
+   },
+   "US 10Y": {
+    "price": 5.03,
+    "chg_pct": 0.34
+   },
+   "Gold": {
+    "price": 3628.3,
+    "chg_pct": 0.58
+   },
+   "Silver": {
+    "price": 42.13,
+    "chg_pct": 2.81
+   },
+   "Copper": {
+    "price": 5.5,
+    "chg_pct": 2.13
+   },
+   "WTI": {
+    "price": 81.17,
+    "chg_pct": -3.76
+   },
+   "Bitcoin": {
+    "price": 47118.8,
+    "chg_pct": -1.8
+   },
+   "Ethereum": {
+    "price": 1528.39,
+    "chg_pct": -1.08
+   },
+   "USD/KRW": {
+    "price": 1336.28,
+    "chg_pct": -0.0
+   },
+   "JPY/KRW": {
+    "price": 8.24,
+    "chg_pct": -0.42
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 1.28,
+    "chg_5d_pct": 5.28
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 1.26,
+    "chg_5d_pct": 6.56
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 0.9,
+    "chg_5d_pct": 2.01
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": 0.86,
+    "chg_5d_pct": 2.86
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": 0.68,
+    "chg_5d_pct": 1.94
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 0.6,
+    "chg_5d_pct": 3.31
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": 0.49,
+    "chg_5d_pct": 4.42
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": 0.47,
+    "chg_5d_pct": 0.74
+   },
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 0.34,
+    "chg_5d_pct": 7.19
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": 0.26,
+    "chg_5d_pct": 4.46
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 0.15,
+    "chg_5d_pct": 7.61
+   }
+  ],
+  "sp500_breadth": {
+   "n": 500,
+   "advancers": 406,
+   "decliners": 94,
+   "median_chg_pct": 0.63,
+   "top_gainers": [
+    {
+     "ticker": "SMCI",
+     "name": "Supermicro",
+     "chg_pct": 5.47
+    },
+    {
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "chg_pct": 5.27
+    },
+    {
+     "ticker": "BE",
+     "name": "Bloom Energy",
+     "chg_pct": 5.07
+    },
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "chg_pct": 4.36
+    },
+    {
+     "ticker": "LULU",
+     "name": "Lululemon Athletica",
+     "chg_pct": 4.1
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "EBAY",
+     "name": "eBay Inc.",
+     "chg_pct": -2.8
+    },
+    {
+     "ticker": "EXPE",
+     "name": "Expedia Group",
+     "chg_pct": -2.55
+    },
+    {
+     "ticker": "CSGP",
+     "name": "CoStar Group",
+     "chg_pct": -2.46
+    },
+    {
+     "ticker": "RKT",
+     "name": "Rocket Companies",
+     "chg_pct": -2.04
+    },
+    {
+     "ticker": "GDDY",
+     "name": "GoDaddy",
+     "chg_pct": -2.01
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 증시 3대 지수 동반 상승, VIX 9.63% 하락",
+  "summary": "S&P 500은 0.82%, 나스닥은 1.14%, 다우는 0.65% 올랐다. 변동성지수 VIX는 15.68로 내렸고, S&P 500 종목 500개 중 406개가 상승했다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 7378.44로 0.82% 상승했고 나스닥은 25028.96으로 1.14% 올랐다. 다우존스는 50106.46으로 0.65% 상승했다. VIX는 15.68로 9.63% 하락했다. 미국 10년물 금리는 5.03으로 0.34% 변동했다."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "11개 섹터 ETF가 모두 상승했다. 산업재·방산(XLI)이 1.28%, 기술·반도체(XLK)가 1.26%로 가장 크게 올랐다. 부동산·리츠(XLRE)는 0.9%, 소재·화학(XLB)은 0.86% 상승했다. 에너지(XLE)는 0.15%로 상승폭이 가장 작았지만 5일 기준으로는 7.61%로 가장 높았다."
+   },
+   {
+    "title": "시장 폭·종목",
+    "body": "S&P 500 상승 종목은 406개, 하락 종목은 94개였고 중간값 등락률은 0.63%였다. 상승률 상위에는 Supermicro 5.47%, Coherent 5.27%, Bloom Energy 5.07%, Nvidia 4.36%, Lululemon 4.1%가 올랐다. 하락률 상위에는 eBay -2.8%, Expedia -2.55%, CoStar -2.46%가 있었다. 개별 종목의 등락 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "원자재·기타 자산",
+    "body": "은은 2.81%, 구리는 2.13%, 금은 0.58% 올랐다. WTI는 81.17로 3.76% 하락했다. 비트코인은 1.8%, 이더리움은 1.08% 내렸다. 달러/원은 1336.28로 변동이 없었고 엔/원은 8.24로 0.42% 하락했다. WTI 하락의 원인은 데이터상 확인되지 않는다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2584,
+    "out": 827,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-24 10:19"
+ }
+}
