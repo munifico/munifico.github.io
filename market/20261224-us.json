@@ -1,0 +1,238 @@
+{
+ "inputs": {
+  "market_date": "20261224",
+  "indicators": {
+   "S&P 500": {
+    "price": 7430.93,
+    "chg_pct": 0.71
+   },
+   "Nasdaq": {
+    "price": 25187.15,
+    "chg_pct": 0.63
+   },
+   "Dow Jones": {
+    "price": 50539.15,
+    "chg_pct": 0.86
+   },
+   "EWY": {
+    "price": 126.69,
+    "chg_pct": -0.51
+   },
+   "DRAM": {
+    "price": 40.37,
+    "chg_pct": -1.27
+   },
+   "VIX": {
+    "price": 14.82,
+    "chg_pct": -5.48
+   },
+   "US 10Y": {
+    "price": 5.03,
+    "chg_pct": 0.0
+   },
+   "Gold": {
+    "price": 3646.7,
+    "chg_pct": 0.78
+   },
+   "Silver": {
+    "price": 42.75,
+    "chg_pct": 3.12
+   },
+   "Copper": {
+    "price": 5.51,
+    "chg_pct": 1.89
+   },
+   "WTI": {
+    "price": 80.93,
+    "chg_pct": -0.44
+   },
+   "Bitcoin": {
+    "price": 48495.34,
+    "chg_pct": 3.18
+   },
+   "Ethereum": {
+    "price": 1546.68,
+    "chg_pct": 1.48
+   },
+   "USD/KRW": {
+    "price": 1333.51,
+    "chg_pct": -0.21
+   },
+   "JPY/KRW": {
+    "price": 8.21,
+    "chg_pct": -0.74
+   }
+  },
+  "sector_etf": [
+   {
+    "etf": "XLC",
+    "sector": "커뮤니케이션",
+    "chg_1d_pct": 1.21,
+    "chg_5d_pct": 6.22
+   },
+   {
+    "etf": "XLRE",
+    "sector": "부동산·리츠",
+    "chg_1d_pct": 1.19,
+    "chg_5d_pct": 2.17
+   },
+   {
+    "etf": "XLF",
+    "sector": "금융",
+    "chg_1d_pct": 1.04,
+    "chg_5d_pct": 3.41
+   },
+   {
+    "etf": "XLV",
+    "sector": "헬스케어",
+    "chg_1d_pct": 0.96,
+    "chg_5d_pct": 2.07
+   },
+   {
+    "etf": "XLE",
+    "sector": "에너지",
+    "chg_1d_pct": 0.88,
+    "chg_5d_pct": 5.78
+   },
+   {
+    "etf": "XLB",
+    "sector": "소재·화학",
+    "chg_1d_pct": 0.85,
+    "chg_5d_pct": 2.6
+   },
+   {
+    "etf": "XLU",
+    "sector": "유틸리티·원전",
+    "chg_1d_pct": 0.78,
+    "chg_5d_pct": 2.27
+   },
+   {
+    "etf": "XLP",
+    "sector": "필수소비재",
+    "chg_1d_pct": 0.72,
+    "chg_5d_pct": 1.12
+   },
+   {
+    "etf": "XLI",
+    "sector": "산업재·방산",
+    "chg_1d_pct": 0.65,
+    "chg_5d_pct": 3.68
+   },
+   {
+    "etf": "XLY",
+    "sector": "경기소비재",
+    "chg_1d_pct": 0.52,
+    "chg_5d_pct": 3.16
+   },
+   {
+    "etf": "XLK",
+    "sector": "기술·반도체",
+    "chg_1d_pct": 0.45,
+    "chg_5d_pct": 1.26
+   }
+  ],
+  "sp500_breadth": {
+   "n": 501,
+   "advancers": 441,
+   "decliners": 60,
+   "median_chg_pct": 0.86,
+   "top_gainers": [
+    {
+     "ticker": "GNRC",
+     "name": "Generac",
+     "chg_pct": 6.41
+    },
+    {
+     "ticker": "TPR",
+     "name": "Tapestry, Inc.",
+     "chg_pct": 5.79
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands",
+     "chg_pct": 3.98
+    },
+    {
+     "ticker": "AXON",
+     "name": "Axon Enterprise",
+     "chg_pct": 3.92
+    },
+    {
+     "ticker": "COIN",
+     "name": "Coinbase",
+     "chg_pct": 3.55
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "TER",
+     "name": "Teradyne",
+     "chg_pct": -2.67
+    },
+    {
+     "ticker": "CIEN",
+     "name": "Ciena",
+     "chg_pct": -2.56
+    },
+    {
+     "ticker": "MRVL",
+     "name": "Marvell Technology",
+     "chg_pct": -2.41
+    },
+    {
+     "ticker": "BE",
+     "name": "Bloom Energy",
+     "chg_pct": -2.34
+    },
+    {
+     "ticker": "GLW",
+     "name": "Corning Inc.",
+     "chg_pct": -1.82
+    }
+   ]
+  }
+ },
+ "ai": {
+  "headline": "미국 3대 지수 동반 상승, VIX 14.82로 하락하며 시장 폭 넓게 확산",
+  "summary": "S&P 500 7430.93(+0.71%), Nasdaq 25187.15(+0.63%), Dow Jones 50539.15(+0.86%)가 함께 올랐고 VIX는 -5.48% 내렸다. 11개 섹터 ETF가 모두 상승했으며 S&P 500 구성 종목 중 441개가 올랐다.",
+  "sections": [
+   {
+    "title": "지수·변동성",
+    "body": "S&P 500은 +0.71%, Nasdaq은 +0.63%, Dow Jones는 +0.86%로 마감해 세 지수가 모두 상승했다. VIX는 14.82로 -5.48% 하락했다. US 10Y는 5.03으로 변동이 없었다(0.0%)."
+   },
+   {
+    "title": "섹터 흐름",
+    "body": "섹터 ETF는 11개 모두 상승했다. 커뮤니케이션(XLC)이 +1.21%로 가장 강했고 부동산·리츠(XLRE) +1.19%, 금융(XLF) +1.04%가 뒤를 이었다. 기술·반도체(XLK)는 +0.45%로 상승폭이 가장 작았다. 5일 기준으로는 XLC +6.22%, XLE +5.78%가 두드러진다."
+   },
+   {
+    "title": "시장 폭·종목",
+    "body": "S&P 500 501개 종목 중 상승 441개, 하락 60개였고 중앙값 등락률은 +0.86%였다. 상승률 상위는 Generac +6.41%, Tapestry +5.79%, Las Vegas Sands +3.98% 순이었다. 하락 상위는 Teradyne -2.67%, Ciena -2.56%, Marvell Technology -2.41% 등으로 반도체·네트워크 관련 종목이 눈에 띈다. 개별 종목 움직임의 원인은 데이터상 확인되지 않는다."
+   },
+   {
+    "title": "원자재·가상자산·환율",
+    "body": "Silver는 +3.12%, Copper는 +1.89%, Gold는 +0.78% 올랐고 WTI는 -0.44% 내린 80.93이었다. Bitcoin은 +3.18%, Ethereum은 +1.48% 상승했다. USD/KRW는 1333.51로 -0.21%, JPY/KRW는 8.21로 -0.74%를 기록했다."
+   },
+   {
+    "title": "체크포인트",
+    "body": "EWY는 -0.51%, DRAM은 -1.27%로 지수 상승과 달리 하락했다. XLK 상승폭이 작고 반도체 관련 종목이 하락 상위에 포함된 점이 DRAM 약세와 같은 방향이다. 다만 이 움직임의 원인은 데이터상 확인되지 않는다."
+   }
+  ]
+ },
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "attempts": [
+   {
+    "ungrounded": []
+   }
+  ],
+  "usage": [
+   {
+    "in": 2648,
+    "out": 998,
+    "model": "claude-sonnet-5-5",
+    "stop": "end_turn"
+   }
+  ],
+  "generated": "2026-12-25 06:50"
+ }
+}
