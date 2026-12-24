@@ -31,6 +31,10 @@ details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:12px 
 .ctl{display:flex;justify-content:space-between;gap:14px;align-items:center}.ctl select{height:44px;background:var(--bg)}
 a{color:inherit;text-underline-offset:3px}
 @media(min-width:760px){.two{grid-template-columns:1fr 1fr}.wl{gap:0 28px}.dd{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}}
+#th mark{display:inline-block;margin-bottom:3px}.now{display:grid;gap:14px 48px}#kc{margin-top:14px}.st,.th{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}.th{margin-top:10px}.st li,.th li{border-bottom:1px solid var(--line);padding:10px 0;display:grid;align-items:baseline}
+.st li{grid-template-columns:4.2em minmax(0,1fr);gap:0 10px}.st b,.th b{font-size:18px}.st .dim{grid-column:2}
+.th li{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.th strong{font-size:20px}.th i{grid-column:1/-1;height:12px;background:var(--up)}.th .d i{background:var(--dn)}.th .dim{grid-column:1/-1}
+@media(min-width:800px){.now{grid-template-columns:1.1fr 1fr;align-items:start}}
 [hidden]{display:none!important}
 </style><style></style>
 </head><body>
@@ -57,8 +61,12 @@ a{color:inherit;text-underline-offset:3px}
 }
 </style><div class="hn-g"><a href="../hub/" aria-current="page"><span>🏠</span>오늘</a><a href="../board/"><span>🎯</span>종목</a><a href="../flow2/"><span>🐋</span>수급</a><a href="../band/"><span>🗺️</span>시장</a><a href="../signals/"><span>📒</span>성과</a></div><div class="hn-p"><a href="../hub/" aria-current="page">허브</a><a href="../track/">추적 현황</a><a href="../market/">시황</a><a href="../deck/">시그널덱</a></div></nav>
 <main>
-<h1 id="h">시장 상태</h1><p class="dim" id="sub"></p>
-<div id="rc"></div><div class="wl" id="wl"></div>
+<p class="dim" id="sub"></p>
+<div class="now"><div><h1 id="h">시장 상태</h1><p id="ld"></p><svg id="kc" height="210" role="img" aria-label="코스피 최근 1년"></svg></div>
+<ul class="st" id="st"></ul></div><div id="rc"></div>
+<section id="S_th"><h2 id="th"></h2><p class="dim" id="ts"></p><ul class="th" id="tl"></ul><p class="dim" style="margin-top:10px">이미 오른 테마를 보여 주는 자료이며 추천이 아닙니다. 우리 시험에서는 뜨거운 테마를 뒤따라 산 27가지 방법 중 25가지가 비용을 빼면 손실이었습니다.</p></section>
+<section id="S_co"><h2>많이 올랐다가 지금은 쉬는 테마</h2><p class="dim">20거래일 동안 20% 넘게 올랐지만 최근 5거래일은 내린 곳</p><ul class="th" id="cl2"></ul></section>
+<section id="S_wl"><h2 id="wh"></h2><p class="dim">200일선은 최근 200거래일의 평균 가격이고, 그 아래면 긴 하락 흐름으로 봅니다.</p><div class="wl" id="wl"></div></section>
 <section id="S_env"><h2 id="eh"></h2><p class="dim" id="es"></p><ul class="l q" id="el"></ul><details><summary>매수·매도 규칙 보기</summary><ul id="er"></ul></details></section>
 <section id="S_risk"><h2 id="rh"></h2><p class="dim">판단에 쓰는 참고 지표이며, 매매 신호가 아닙니다.</p><ul class="l" id="rl"></ul><details><summary id="ro"></summary><ul class="l" id="rk" style="padding-left:0"></ul></details><details><summary>지표 설명</summary><p class="dim" id="rx"></p></details></section>
 <section id="S_mk"><h2>시세</h2><p class="dim">코인을 뺀 나머지는 직전 거래일 종가</p><div class="two" id="mk"></div></section>
@@ -75,10 +83,22 @@ const $=i=>document.getElementById(i),E=v=>String(v??'').replace(/[&<>"']/g,c=>'
 const P=(v,d=1)=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+'%',C=v=>v>0?'up':v<0?'dn':'',clean=s=>String(s||'').replace(/[\u{1F300}-\u{1FAFF}\u2705\u26A0\u26AA\uFE0F\u2713]/gu,'').trim();
 const sec=(id,f)=>{try{f()}catch(e){console.warn(id,e);const s=$(id);if(s)s.hidden=true}};
 const li=(a,b,c)=>`<li><strong>${a}</strong><b>${b}</b>${c?`<span class="dim">${c}</span>`:''}</li>`;
+fetch('now.json?_='+Date.now()).then(r=>r.json()).then(d=>{
+ const K=d.kospi,D=K.px,h=K.hi,l=K.lo,e=D.length-1,dt=s=>`${+s.slice(4,6)}월 ${+s.slice(6)}일`,mo=s=>+s.slice(4,6)+'월',dn=K.dd<=-5;
+ sec('sub',()=>{$('sub').textContent=`${d.generated} 갱신. 코스피는 ${dt(K.asof)} 종가`});$('h').textContent=K.head;
+ $('ld').innerHTML=dn?(K.up>=1?`코스피는 ${mo(K.dates[h])} 고점 ${A(D[h])}에서 ${dt(K.dates[l])} ${A(D[l])}까지 내렸다가 <b class="up">${Math.round(K.up)}% 되올랐습니다.</b> 고점보다는 <b class="dn">${Math.round(-K.dd)}% 낮습니다.</b>`:`코스피는 ${mo(K.dates[h])} 고점 ${A(D[h])}보다 <b class="dn">${Math.round(-K.dd)}% 낮고</b>, 1년 고점 뒤 가장 낮은 곳 근처입니다.`):`코스피 ${A(D[e])}. 1년 최고가 ${A(D[h])}와 ${Math.abs(K.dd).toFixed(1)}% 차이입니다.`;
+ const kd=()=>{const s=$('kc'),w=s.clientWidth,mx=Math.max(...D),mn=Math.min(...D),X=i=>i/e*(w-6)+2,Y=v=>172-(v-mn)/(mx-mn)*140,L=(a,b,c,k)=>b>a?`<polyline points="${D.slice(a,b+1).map((v,i)=>X(a+i).toFixed(1)+','+Y(v).toFixed(1)).join(' ')}" fill="none" stroke="var(--${c})" stroke-width="${k}"/>`:'',
+  an=(i)=>X(i)<60?'start':X(i)>w-60?'end':'middle',T=(x,y,a,t,q='')=>`<text x="${x}" y="${y}" text-anchor="${a}" style="${q}">${t}</text>`,near=Math.max(...D.slice(Math.floor(e*.72)));
+  s.innerHTML=`<line x1="0" x2="${w}" y1="190" y2="190" stroke="var(--line)"/>`+(dn?L(0,h,'dim',2)+L(h,l,'dn',3)+L(l,e,'up',4)+(h<e*.72?T(X(h),Y(D[h])-8,an(h),mo(K.dates[h])+' 고점 '+A(D[h])):'')+(l<e-2?T(X(l)-8,Math.min(186,Y(D[l])+15),l<e*.3?'start':'end',mo(K.dates[l])+' 저점 '+A(D[l])):''):L(0,e,'ink',3))
+   +T(w,Math.max(16,Y(near)-10),'end','지금 '+A(D[e]),'font-size:17px;font-weight:700;fill:var(--ink)')+T(0,206,'start',K.dates[0].slice(0,4)+'년 '+mo(K.dates[0]))+T(w,206,'end',K.asof.slice(0,4)+'년 '+mo(K.asof))};new ResizeObserver(kd).observe($('kc'));
+ $('st').innerHTML=d.rows.map(r=>`<li><span>${E(r[0])}</span><b>${r[1]=='켜짐'?'<mark>켜짐</mark>':E(r[1])}</b><span class="dim">${E(r[2])}</span></li>`).join('');
+ const t=d.themes,mx=t?Math.max(1,...[...t.lead,...t.cool].map(x=>Math.abs(x.d5))):1,row=x=>`<li class="${x.d5<0?'d':''}"><b>${E(x.name)}</b><strong class="${C(x.d5)}">${P(x.d5)}</strong><i style="width:${Math.abs(x.d5)/mx*100}%"></i><span class="dim">하루 <span class="${C(x.d1)}">${P(x.d1)}</span>${x.d5>0&&x.d1<0?' (하루 쉼)':''}, 20일 ${P(x.d20)}. ${x.n}종목 중 ${x.up}개 상승${x.top.length?'<br>'+(x.d5<0?'그래도 오른 종목: ':'')+x.top.map(s=>E(s[0])).join(', '):''}</span></li>`;
+ sec('S_th',()=>{$('th').innerHTML=t.lead.length?`지금 주도 테마는 ${t.lead.slice(0,3).map(x=>`<mark>${E(x.name)}</mark>`).join(' ')}`:'지금은 뚜렷한 주도 테마가 없음';$('ts').textContent=`${dt(t.asof)} 종가까지 최근 5거래일 평균 상승률 순서. 테마에 든 종목 전체의 평균은 ${P(t.avg5)}`;$('tl').innerHTML=t.lead.map(row).join('');$('tl').hidden=!t.lead.length});
+ sec('S_co',()=>{$('S_co').hidden=!t.cool.length;$('cl2').innerHTML=t.cool.map(row).join('')});
+}).catch(e=>{console.error(e);['ld','kc','st','S_th','S_co'].forEach(i=>$(i).hidden=true);$('kc').style.display='none'});
 fetch('data.json?_='+Date.now()).then(r=>r.json()).then(d=>{
- sec('wl',()=>{$('sub').textContent=d.generated+' 갱신';const T=d.derisk.items,dn=T.filter(x=>x.pct_ma200<0),num=['','한','두','세','네'];
- $('h').textContent=dn.length==T.length?`${num[T.length]} 지수 모두 200일선 아래`:dn.length?`${dn.map(x=>x.name).join(', ')} 200일선 아래`:`${num[T.length]} 지수 모두 200일선 위`;
- $('sub').textContent=`${d.generated} 갱신. 200일선은 최근 200거래일의 평균 가격이고, 그 아래면 긴 하락 흐름으로 봅니다.`;
+ sec('wl',()=>{const T=d.derisk.items,dn=T.filter(x=>x.pct_ma200<0),num=['','한','두','세','네'];
+ $('wh').textContent=dn.length==T.length?`${num[T.length]} 지수 모두 200일선 아래`:dn.length?`${dn.map(x=>x.name).join(', ')} 200일선 아래`:`${num[T.length]} 지수 모두 200일선 위`;
  const mx=Math.max(5,...T.map(x=>Math.abs(x.pct_ma200))),H=150,hu=Math.max(0,...T.map(x=>x.pct_ma200))/mx*H,hd=Math.max(0,...T.map(x=>-x.pct_ma200))/mx*H;$('wl').style.cssText=`--a:${hu?hu+44:26}px;--z:${hd?hd+48:8}px`;
  $('wl').innerHTML=T.map((x,i)=>{const h=Math.max(3,Math.abs(x.pct_ma200)/mx*H),u=x.pct_ma200>=0,b=`<b class="${C(x.pct_ma200)}">${P(x.pct_ma200)}</b>`;
  return`<div><div class="t">${u?b+`<i style="height:${h}px"></i>`:i?'':'<span class="dim">200일선</span>'}</div><div class="b">${u?'':`<i style="height:${h}px"></i>`+b}</div><span class="n">${E(x.name)}</span><span class="dim">${A(x.close)}</span><span class="dim">${u?'200일선 위':x.days_below_ma200+'일째 아래'}</span></div>`}).join('')});
@@ -88,7 +108,7 @@ fetch('data.json?_='+Date.now()).then(r=>r.json()).then(d=>{
  $('el').innerHTML=g.rows.map((r,i)=>`<li class="${r.key==g.key?'on':''}"><strong>${cond[i]}</strong><b>${r.key==g.key?`<mark>${E(r.action)}</mark>`:E(r.action)}</b><span class="dim">${E(r.exp.replace(/ · /g,', ').replace('PF','손익비'))}</span></li>`).join('');$('er').innerHTML=g.rules.map(x=>`<li>${E(x)}</li>`).join('')});
  sec('S_risk',()=>{const R=[...(d.bubble?.items||[]).filter(x=>x.auto).map(x=>({name:x.name,value:x.value,unit:x.unit,status:x.status=='위험'?'bad':'ok',note:'경계선 '+x.threshold})),...d.risk.items],bad=R.filter(x=>x.status!='ok'),W=x=>li(E(clean(x.name))+(x.status=='bad'?' <mark>위험</mark>':''),E(x.value)+E(x.unit),E(clean(x.note)).replace(/ · /g,', '));
  $('rh').textContent=`위험 신호 ${R.length}개 중 ${bad.length}개가 켜짐`;$('rl').innerHTML=bad.map(W).join('');$('ro').textContent=`정상 범위 ${R.length-bad.length}개 보기`;$('rk').innerHTML=R.filter(x=>x.status=='ok').map(W).join('');$('rx').textContent=clean(d.risk.help)});
- const mk=()=>sec('S_mk',()=>{$('mk').innerHTML=d.market.map(m=>`<div><h3>${E(m.title)}${m.note?` <span class="dim" style="font-weight:400">${E(m.note)}</span>`:''}</h3><ul class="l">${m.items.map(x=>li(E(x.name),`${A(x.value)} <span class="${C(x.chg)}" style="display:inline-block;min-width:4.4em">${P(x.chg,2)}</span>`)).join('')}</ul></div>`).join('')});mk();
+ const mk=()=>sec('S_mk',()=>{$('mk').innerHTML=d.market.map(m=>`<div><h3>${E(m.title)}${m.note?` <span class="dim" style="font-weight:400">${E(m.note)}</span>`:''}</h3><ul class="l">${m.items.map(x=>li(E(x.name),`${A(x.value)} <span class="${C(x.chg)}" style="display:inline-block;min-width:4.4em">${x.chg==null?'확인 못 함':P(x.chg,2)}</span>`)).join('')}</ul></div>`).join('')});mk();
  fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true').then(r=>r.json()).then(c=>{d.market.push({title:'코인',note:'달러, 24시간 등락, 실시간',items:[['비트코인',c.bitcoin],['이더리움',c.ethereum]].map(x=>({name:x[0],value:x[1].usd,chg:x[1].usd_24h_change}))});mk()}).catch(()=>{d.market.push({title:'코인',note:'시세를 불러오지 못했습니다',items:[]});mk()});
  sec('S_cr',()=>{const c=d.credit,m=c.margin;$('cs').textContent=`${c.asof.slice(5).replace('-','.')} 기준. 많이 쌓인 채 주가가 내리면 강제 매도가 늘어납니다.`;
  $('cl').innerHTML=li('신용융자',c.value_jo+'조원',`고점 ${c.hi_jo}조원보다 ${Math.abs(c.off_high_pct)}% 적고, 5일 동안 ${P(c.chg5_pct)}`)+li('고객예탁금',m.deposit_jo+'조원')+li('미수금',A(m.misu_eok)+'억원',`전날보다 ${m.misu_chg<0?'−':'+'}${A(Math.abs(m.misu_chg))}억원`)+li('반대매매',m.forced_eok+'억원',`최근 5일 중 가장 많았던 날은 ${m.max5_date}, ${m.max5_eok}억원`)});
